@@ -20,3 +20,21 @@ Start in an updated browser on github.com. Read the linked contribution guide an
 Use a patched disposable VM with no shared folders, clipboard, SSH forwarding, host Docker socket, cloud credentials or access to internal networks. Use a non-admin account, restrict network access and review workspace tasks, setup hooks, dependency changes and build scripts before execution. Verify upstream release signatures or attestations where available. A lockfile alone cannot establish trust. Discard the VM afterward. If isolation is unavailable, stay with feedback that needs no build.
 
 Further reading includes [GitHub account security](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa), [VS Code Workspace Trust](https://code.visualstudio.com/docs/editing/workspaces/workspace-trust) and [GitHub Actions secure use](https://docs.github.com/en/actions/reference/security/secure-use).
+
+## Refresh contributor metrics
+
+Use Python 3.10+ and supply a read-only GitHub credential via `GITHUB_TOKEN` or an authenticated GitHub CLI. Only GitHub receives the token. The following commands install the YAML dependency, run offline tests and fetch ten seeds.
+
+```sh
+python3 -m pip install -r requirements.txt
+python3 -m unittest discover -s tests
+python3 scripts/fetch_metrics.py --limit 10
+```
+
+Run `python3 scripts/fetch_metrics.py --resume` to process all seeds without a successful update today (UTC). The limit applies after skipping. Each success replaces one row atomically in [data/orgs.json](data/orgs.json). Failures preserve prior rows and produce a nonzero exit. Check timestamps before comparing results.
+
+Each seed uses one GraphQL request and one public Scorecard request. The sample covers the 30 most recently updated closed or merged PRs. Only human authors marked NONE or FIRST_TIME_CONTRIBUTOR count. GitHub can reclassify authors after a merge, so these rates can underestimate first-time acceptance. The median uses only PRs with a human reply and includes peers. The query reads up to 100 comments and 100 reviews per PR. Check truncated_pr_count for possible gaps.
+
+The score adds up to 40 points for merge rate (20 with no sample), 25 × 24 / (24 + median hours) for response speed (12.5 when unknown), twice the Scorecard rating (12 for a 404), and 1.5 per matching open issue up to 15. Inspect low_sample and status before relying on rank.
+
+The device gate checks the requested five conditions. Missing or inconclusive Scorecard checks are unknown. The [OSI list](scripts/osi-licenses.txt) uses isOsiApproved from [SPDX license data](https://github.com/spdx/license-list-data/blob/main/json/licenses.json), snapshot e8ed352. Missing or unrecognized GitHub SPDX identifiers including NOASSERTION block conservatively, even where the earlier manual audit confirmed a license. ACTIVE does not guarantee safe execution.

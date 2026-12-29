@@ -1,0 +1,394 @@
+[
+  {
+    "repo": "angular/angular",
+    "tier": "tier_1_flagship",
+    "bucket": "beginner_friendly_unknowns",
+    "primary_language": "TypeScript",
+    "domain_tags": [
+      "frontend",
+      "framework"
+    ],
+    "gsoc_years": [],
+    "stargazerCount": 101660,
+    "isArchived": false,
+    "licenseInfo": {
+      "spdxId": "MIT"
+    },
+    "pushedAt": "2026-12-28T22:40:52Z",
+    "unknown_pr_count": 4,
+    "unknown_pr_merge_rate": 0.0,
+    "low_sample": false,
+    "median_first_response_hours": 0.5105555555555555,
+    "responded_pr_count": 2,
+    "truncated_pr_count": 0,
+    "hasSecurityPolicy": true,
+    "open_issues": 0,
+    "scorecard_status": "INDEXED",
+    "security_score": 7.7,
+    "scorecard_checks": {
+      "Dangerous-Workflow": 10,
+      "Binary-Artifacts": 10,
+      "Token-Permissions": 10,
+      "Maintained": 10
+    },
+    "device_safe": true,
+    "status": "ACTIVE",
+    "block_reasons": [],
+    "contributor_score": 39.88,
+    "response_speed": "FAST_<24H",
+    "updated_at": "2026-12-29T15:25:44.724464+00:00"
+  },
+  {
+    "repo": "ansible/ansible",
+    "tier": "tier_1_flagship",
+    "bucket": "beginner_friendly_unknowns",
+    "primary_language": "Python",
+    "domain_tags": [
+      "automation",
+      "infrastructure"
+    ],
+    "gsoc_years": [],
+    "stargazerCount": 72205,
+    "isArchived": false,
+    "licenseInfo": {
+      "spdxId": "GPL-3.0"
+    },
+    "pushedAt": "2026-12-23T16:45:55Z",
+    "unknown_pr_count": 8,
+    "unknown_pr_merge_rate": 0.0,
+    "low_sample": false,
+    "median_first_response_hours": 0.058888888888888886,
+    "responded_pr_count": 8,
+    "truncated_pr_count": 0,
+    "hasSecurityPolicy": true,
+    "open_issues": 0,
+    "scorecard_status": "INDEXED",
+    "security_score": 7.1,
+    "scorecard_checks": {
+      "Dangerous-Workflow": null,
+      "Binary-Artifacts": 10,
+      "Token-Permissions": null,
+      "Maintained": 10
+    },
+    "device_safe": true,
+    "status": "ACTIVE",
+    "block_reasons": [],
+    "contributor_score": 39.14,
+    "response_speed": "FAST_<24H",
+    "updated_at": "2026-12-29T15:25:46.424316+00:00"
+  },
+  {
+    "repo": "apache/airflow",
+    "tier": "tier_1_flagship",
+    "bucket": "beginner_friendly_unknowns",
+    "primary_language": "Python",
+    "domain_tags": [
+      "data",
+      "orchestration"
+    ],
+    "gsoc_years": [],
+    "stargazerCount": 48115,
+    "isArchived": false,
+    "licenseInfo": {
+      "spdxId": "Apache-2.0"
+    },
+    "pushedAt": "2026-12-29T14:36:32Z",
+    "unknown_pr_count": 0,
+    "unknown_pr_merge_rate": null,
+    "low_sample": true,
+    "median_first_response_hours": null,
+    "responded_pr_count": 0,
+    "truncated_pr_count": 0,
+    "hasSecurityPolicy": true,
+    "open_issues": 93,
+    "scorecard_status": "INDEXED",
+    "security_score": 7.7,
+    "scorecard_checks": {
+      "Dangerous-Workflow": null,
+      "Binary-Artifacts": 10,
+      "Token-Permissions": null,
+      "Maintained": 10
+    },
+    "device_safe": true,
+    "status": "ACTIVE",
+    "block_reasons": [],
+    "contributor_score": 62.9,
+    "response_speed": "UNKNOWN",
+    "updated_at": "2026-12-29T15:25:47.894131+00:00"
+  },
+  {
+    "repo": "astral-sh/ruff",
+    "tier": "tier_1_flagship",
+    "bucket": "beginner_friendly_unknowns",
+    "primary_language": "Rust",
+    "domain_tags": [
+      "linting",
+      "formatting"
+    ],
+    "gsoc_years": [],
+    "stargazerCount": 52301,
+    "isArchived": false,
+    "licenseInfo": {
+      "spdxId": "MIT"
+    },
+    "pushedAt": "2026-12-27T17:51:58Z",
+    "unknown_pr_count": 26,
+    "unknown_pr_merge_rate": 0.0,
+    "low_sample": false,
+    "median_first_response_hours": 0.42388888888888887,
+    "responded_pr_count": 2,
+    "truncated_pr_count": 0,
+    "hasSecurityPolicy": false,
+    "open_issues": 2,
+    "scorecard_status": "NOT_INDEXED",
+    "security_score": null,
+    "scorecard_checks": {
+      "Dangerous-Workflow": null,
+      "Binary-Artifacts": null,
+      "Token-Permissions": null,
+      "Maintained": null
+    },
+    "device_safe": true,
+    "status": "ACTIVE",
+    "block_reasons": [],
+    "contributor_score": 39.57,
+    "response_speed": "FAST_<24H",
+    "updated_at": "2026-12-29T15:25:49.313213+00:00"
+  },
+  {
+    "repo": "containerd/containerd",
+    "tier": "tier_1_flagship",
+    "bucket": "beginner_friendly_unknowns",
+    "primary_language": "Go",
+    "domain_tags": [
+      "containers",
+      "runtime"
+    ],
+    "gsoc_years": [],
+    "stargazerCount": 21662,
+    "isArchived": false,
+    "licenseInfo": {
+      "spdxId": "Apache-2.0"
+    },
+    "pushedAt": "2026-12-29T06:01:01Z",
+    "unknown_pr_count": 8,
+    "unknown_pr_merge_rate": 0.0,
+    "low_sample": false,
+    "median_first_response_hours": 44.003055555555555,
+    "responded_pr_count": 5,
+    "truncated_pr_count": 0,
+    "hasSecurityPolicy": false,
+    "open_issues": 0,
+    "scorecard_status": "INDEXED",
+    "security_score": 9.3,
+    "scorecard_checks": {
+      "Dangerous-Workflow": 10,
+      "Binary-Artifacts": 10,
+      "Token-Permissions": 10,
+      "Maintained": 10
+    },
+    "device_safe": true,
+    "status": "ACTIVE",
+    "block_reasons": [],
+    "contributor_score": 27.42,
+    "response_speed": "MODERATE_<72H",
+    "updated_at": "2026-12-29T15:25:50.879693+00:00"
+  },
+  {
+    "repo": "denoland/deno",
+    "tier": "tier_1_flagship",
+    "bucket": "beginner_friendly_unknowns",
+    "primary_language": "Rust",
+    "domain_tags": [
+      "runtime",
+      "javascript"
+    ],
+    "gsoc_years": [],
+    "stargazerCount": 109142,
+    "isArchived": false,
+    "licenseInfo": {
+      "spdxId": "MIT"
+    },
+    "pushedAt": "2026-12-28T13:46:07Z",
+    "unknown_pr_count": 9,
+    "unknown_pr_merge_rate": 0.0,
+    "low_sample": false,
+    "median_first_response_hours": 370.0565277777778,
+    "responded_pr_count": 8,
+    "truncated_pr_count": 0,
+    "hasSecurityPolicy": true,
+    "open_issues": 0,
+    "scorecard_status": "INDEXED",
+    "security_score": 6.1,
+    "scorecard_checks": {
+      "Dangerous-Workflow": 10,
+      "Binary-Artifacts": 0,
+      "Token-Permissions": 0,
+      "Maintained": 10
+    },
+    "device_safe": false,
+    "status": "BLOCKED_SECURITY",
+    "block_reasons": [
+      "Binary-Artifacts"
+    ],
+    "contributor_score": 13.72,
+    "response_speed": "SLOW",
+    "updated_at": "2026-12-29T15:25:52.024533+00:00"
+  },
+  {
+    "repo": "envoyproxy/envoy",
+    "tier": "tier_1_flagship",
+    "bucket": "beginner_friendly_unknowns",
+    "primary_language": "C++",
+    "domain_tags": [
+      "proxy",
+      "networking"
+    ],
+    "gsoc_years": [],
+    "stargazerCount": 29482,
+    "isArchived": false,
+    "licenseInfo": {
+      "spdxId": "Apache-2.0"
+    },
+    "pushedAt": "2026-12-29T13:49:40Z",
+    "unknown_pr_count": 1,
+    "unknown_pr_merge_rate": 0.0,
+    "low_sample": false,
+    "median_first_response_hours": 48.375,
+    "responded_pr_count": 1,
+    "truncated_pr_count": 0,
+    "hasSecurityPolicy": true,
+    "open_issues": 1039,
+    "scorecard_status": "INDEXED",
+    "security_score": 8.3,
+    "scorecard_checks": {
+      "Dangerous-Workflow": 10,
+      "Binary-Artifacts": 10,
+      "Token-Permissions": 9,
+      "Maintained": 10
+    },
+    "device_safe": true,
+    "status": "ACTIVE",
+    "block_reasons": [],
+    "contributor_score": 39.89,
+    "response_speed": "MODERATE_<72H",
+    "updated_at": "2026-12-29T15:25:54.257210+00:00"
+  },
+  {
+    "repo": "eslint/eslint",
+    "tier": "tier_1_flagship",
+    "bucket": "beginner_friendly_unknowns",
+    "primary_language": "JavaScript",
+    "domain_tags": [
+      "linting",
+      "tooling"
+    ],
+    "gsoc_years": [],
+    "stargazerCount": 27838,
+    "isArchived": false,
+    "licenseInfo": {
+      "spdxId": "MIT"
+    },
+    "pushedAt": "2026-12-29T14:15:14Z",
+    "unknown_pr_count": 10,
+    "unknown_pr_merge_rate": 0.0,
+    "low_sample": false,
+    "median_first_response_hours": 2.433611111111111,
+    "responded_pr_count": 9,
+    "truncated_pr_count": 0,
+    "hasSecurityPolicy": false,
+    "open_issues": 1,
+    "scorecard_status": "INDEXED",
+    "security_score": 6.8,
+    "scorecard_checks": {
+      "Dangerous-Workflow": 10,
+      "Binary-Artifacts": 10,
+      "Token-Permissions": 0,
+      "Maintained": 10
+    },
+    "device_safe": true,
+    "status": "ACTIVE",
+    "block_reasons": [],
+    "contributor_score": 37.8,
+    "response_speed": "FAST_<24H",
+    "updated_at": "2026-12-29T15:25:56.151881+00:00"
+  },
+  {
+    "repo": "expressjs/express",
+    "tier": "tier_1_flagship",
+    "bucket": "beginner_friendly_unknowns",
+    "primary_language": "JavaScript",
+    "domain_tags": [
+      "web",
+      "backend"
+    ],
+    "gsoc_years": [],
+    "stargazerCount": 69965,
+    "isArchived": false,
+    "licenseInfo": {
+      "spdxId": "MIT"
+    },
+    "pushedAt": "2026-12-29T03:37:30Z",
+    "unknown_pr_count": 12,
+    "unknown_pr_merge_rate": 0.0,
+    "low_sample": false,
+    "median_first_response_hours": 93.87291666666667,
+    "responded_pr_count": 12,
+    "truncated_pr_count": 0,
+    "hasSecurityPolicy": false,
+    "open_issues": 1,
+    "scorecard_status": "INDEXED",
+    "security_score": 8.8,
+    "scorecard_checks": {
+      "Dangerous-Workflow": 10,
+      "Binary-Artifacts": 10,
+      "Token-Permissions": 10,
+      "Maintained": 10
+    },
+    "device_safe": true,
+    "status": "ACTIVE",
+    "block_reasons": [],
+    "contributor_score": 24.19,
+    "response_speed": "SLOW",
+    "updated_at": "2026-12-29T15:25:57.814581+00:00"
+  },
+  {
+    "repo": "godotengine/godot",
+    "tier": "tier_1_flagship",
+    "bucket": "beginner_friendly_unknowns",
+    "primary_language": "C++",
+    "domain_tags": [
+      "games",
+      "engine"
+    ],
+    "gsoc_years": [],
+    "stargazerCount": 123161,
+    "isArchived": false,
+    "licenseInfo": {
+      "spdxId": "MIT"
+    },
+    "pushedAt": "2026-12-27T14:14:55Z",
+    "unknown_pr_count": 6,
+    "unknown_pr_merge_rate": 0.0,
+    "low_sample": false,
+    "median_first_response_hours": 0.09944444444444445,
+    "responded_pr_count": 5,
+    "truncated_pr_count": 0,
+    "hasSecurityPolicy": false,
+    "open_issues": 0,
+    "scorecard_status": "INDEXED",
+    "security_score": 5.3,
+    "scorecard_checks": {
+      "Dangerous-Workflow": 10,
+      "Binary-Artifacts": 8,
+      "Token-Permissions": 0,
+      "Maintained": 10
+    },
+    "device_safe": true,
+    "status": "ACTIVE",
+    "block_reasons": [],
+    "contributor_score": 35.5,
+    "response_speed": "FAST_<24H",
+    "updated_at": "2026-12-29T15:25:59.604276+00:00"
+  }
+]
