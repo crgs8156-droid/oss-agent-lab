@@ -28,14 +28,14 @@ query Metrics($owner:String!, $name:String!, $issues:String!) {
     pullRequests(first:30, states:[MERGED,CLOSED],
                  orderBy:{field:UPDATED_AT,direction:DESC}) {
       nodes {
-        state authorAssociation author { login __typename } createdAt mergedAt
+        state authorAssociation author { __typename login } createdAt mergedAt
         comments(first:100) {
           pageInfo { hasNextPage }
-          nodes { author { login __typename } createdAt }
+          nodes { author { __typename login } createdAt }
         }
         reviews(first:100) {
           pageInfo { hasNextPage }
-          nodes { author { login __typename } submittedAt }
+          nodes { author { __typename login } submittedAt }
         }
       }
     }
@@ -98,6 +98,10 @@ def timestamp(value):
     return datetime.fromisoformat(value.replace("Z", "+00:00"))
 
 
+BOT_PATTERNS = ("[bot]", "-bot", "bot-", "cla", "codecov", "mergify", "bors",
+                "dependabot", "renovate", "github-actions")
+
+
 def human(item):
     if (item.get("author") or {}).get("__typename") == "Bot":
         return ""
@@ -112,7 +116,7 @@ def contributor_metrics(prs):
     delays = []
     for pr in prs:
         author = human(pr)
-        if not author or pr["authorAssociation"] not in {"FIRST_TIME_CONTRIBUTOR", "NONE"}:
+        if not author or pr["authorAssociation"] in {"OWNER", "MEMBER", "COLLABORATOR"}:
             continue
         count += 1
         merged += pr["state"] == "MERGED"
@@ -121,14 +125,16 @@ def contributor_metrics(prs):
         for kind, field in (("comments", "createdAt"), ("reviews", "submittedAt")):
             for event in pr[kind]["nodes"]:
                 login = human(event)
-                if login and login != author and event[field]:
+                if not login or login == author or any(pattern in login for pattern in BOT_PATTERNS):
+                    continue
+                if event[field]:
                     replies.append(timestamp(event[field]))
         truncated += any(pr[k]["pageInfo"]["hasNextPage"] for k in ("comments", "reviews"))
         if replies:
             delays.append((min(replies) - created).total_seconds() / 3600)
     hours = statistics.median(delays) if delays else None
-    return dict(unknown_pr_count=count, unknown_pr_merge_rate=merged/count if count else None,
-                low_sample=count == 0, median_first_response_hours=hours,
+    return dict(external_pr_count=count, external_pr_merge_rate=merged/count if count else None,
+                low_sample=count < 3, median_first_response_hours=hours,
                 responded_pr_count=len(delays), truncated_pr_count=truncated)
 
 
@@ -140,7 +146,7 @@ def metrics(seed, data, card, now):
     hours = stats["median_first_response_hours"]
     speed = ("UNKNOWN" if hours is None else "FAST_<24H" if hours < 24
              else "MODERATE_<72H" if hours < 72 else "SLOW")
-    merge = 0.5 if stats["low_sample"] else stats["unknown_pr_merge_rate"]
+    merge = 0.30 if stats["low_sample"] else stats["external_pr_merge_rate"]
     response = 0.5 if hours is None else 24 / (24 + hours)
     score = (40 * merge + 25 * response + 2 * (6 if status == "NOT_INDEXED" else security)
              + 15 * min(issues / 10, 1))
@@ -172,6 +178,11 @@ def save(rows):
         json.dump(list(rows.values()), out, indent=2, allow_nan=False)
         out.write("\n")
     os.replace(out.name, OUTPUT)
+
+
+def ranking_key(row):
+    # Other score components can outweigh the conservative merge fallback.
+    return row["external_pr_merge_rate"] is None, -row["contributor_score"]
 
 
 def main():
@@ -215,10 +226,13 @@ def main():
     missing = sum(r["scorecard_status"] == "NOT_INDEXED" for r in results)
     print(f"Tested {len(results)+errors}/{len(selected)} | ACTIVE {active} | "
           f"BLOCKED_SECURITY {len(results)-active} | NOT_INDEXED {missing} | errors {errors}")
-    for r in sorted(results, key=lambda x: -x["contributor_score"])[:5]:
-        rate, hours = r["unknown_pr_merge_rate"], r["median_first_response_hours"]
-        print(r["repo"], r["contributor_score"], "merge", "n/a" if rate is None else f"{rate:.1%}",
-              "response", "n/a" if hours is None else f"{hours:.2f}h", r["status"])
+    print("repo                        score  external_pr_count  external_pr_merge_rate  median_first_response_hours  status")
+    for r in sorted(results, key=ranking_key)[:5]:
+        rate, hours = r["external_pr_merge_rate"], r["median_first_response_hours"]
+        rate_text = "N/A" if rate is None else f"{rate:.1%}"
+        hours_text = "N/A" if hours is None else f"{hours:.2f}"
+        print(f"{r['repo']:<26} {r['contributor_score']:6.2f} {r['external_pr_count']:18} "
+              f"{rate_text:>23} {hours_text:>28}  {r['status']}")
     return int(len(results) != len(selected))
 
 

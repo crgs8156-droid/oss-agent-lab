@@ -18,7 +18,7 @@ class MetricsTests(TestCase):
         self.data = dict(repository=self.repo, search={"issueCount": 0})
         self.now = datetime(2026, 4, 1, tzinfo=timezone.utc)
 
-    def test_unknown_sample(self):
+    def test_external_sample(self):
         def comment(login):
             return dict(author=dict(login=login), createdAt="2026-01-01T01:00:00Z")
 
@@ -30,9 +30,9 @@ class MetricsTests(TestCase):
                   reviews=events(dict(author={"login": "peer"}, submittedAt="2026-01-02T00:00:00Z")))
         stats = fm.contributor_metrics([
             pr, dict(pr, authorAssociation="FIRST_TIME_CONTRIBUTOR", state="CLOSED", reviews=events()),
-            dict(pr, authorAssociation="CONTRIBUTOR"), dict(pr, author={"login": "dependabot"})])
-        self.assertEqual(stats["unknown_pr_count"], 2)
-        self.assertEqual(stats["unknown_pr_merge_rate"], 0.5)
+            dict(pr, authorAssociation="OWNER"), dict(pr, author={"login": "dependabot"})])
+        self.assertEqual(stats["external_pr_count"], 2)
+        self.assertEqual(stats["external_pr_merge_rate"], 0.5)
         self.assertEqual(stats["median_first_response_hours"], 36)
 
     def test_unindexed_and_empty(self):
@@ -42,10 +42,10 @@ class MetricsTests(TestCase):
         self.assertEqual(row["status"], "ACTIVE")
         self.assertEqual(row["scorecard_status"], "NOT_INDEXED")
         self.assertIsNone(row["security_score"])
-        self.assertIsNone(row["unknown_pr_merge_rate"])
+        self.assertIsNone(row["external_pr_merge_rate"])
         self.assertTrue(row["low_sample"])
         self.assertEqual(row["response_speed"], "UNKNOWN")
-        self.assertEqual(row["contributor_score"], 44.5)
+        self.assertEqual(row["contributor_score"], 36.5)
 
     def test_gate(self):
         for change, risk, blocked in [
@@ -76,3 +76,35 @@ class MetricsTests(TestCase):
                 self.assertEqual(fm.main(), 0)
                 api.assert_called_once_with("org/second", "mock")
             self.assertEqual(len(json.loads(output.read_text())), 2)
+
+    def test_associations_and_small_sample_scores(self):
+        pr = dict(author={"login": "writer"}, state="MERGED", authorAssociation="CONTRIBUTOR",
+                  createdAt="2026-01-01T00:00:00Z", comments=events(), reviews=events())
+        associations = ["CONTRIBUTOR", "FIRST_TIMER", "NONE", "FIRST_TIME_CONTRIBUTOR",
+                        "OWNER", "MEMBER", "COLLABORATOR"]
+        for i, association in enumerate(associations):
+            with self.subTest(association=association):
+                stats = fm.contributor_metrics([dict(pr, authorAssociation=association)])
+                self.assertEqual(stats["external_pr_count"], int(i < 4))
+        for n in (1, 2, 3):
+            self.repo["pullRequests"] = events(*([pr] * n))
+            card = ("NOT_INDEXED", None, dict.fromkeys(fm.CHECKS))
+            row = fm.metrics({}, self.data, card, self.now)
+            self.assertEqual(row["low_sample"], n < 3)
+            self.assertEqual(row["external_pr_merge_rate"], 1)
+            self.assertEqual(row["contributor_score"], 36.5 if n < 3 else 64.5)
+
+    def test_automated_replies(self):
+        for login in ("check[bot]", "ci-bot", "bot-helper", "CLA-check", "my-codecov",
+                      "mergify", "bors", "dependabot-preview", "renovate-ci", "github-actions-ci"):
+            with self.subTest(login=login):
+                reply = dict(author={"login": login}, createdAt="2026-01-01T01:00:00Z",
+                             submittedAt="2026-01-01T02:00:00Z")
+                pr = dict(author={"login": "writer"}, state="CLOSED", authorAssociation="NONE",
+                          createdAt="2026-01-01T00:00:00Z", comments=events(reply), reviews=events(reply))
+                self.assertIsNone(fm.contributor_metrics([pr])["median_first_response_hours"])
+
+    def test_missing_data_ranks_last(self):
+        missing = dict(external_pr_merge_rate=None, contributor_score=59)
+        verified = dict(external_pr_merge_rate=0.1, contributor_score=20)
+        self.assertLess(fm.ranking_key(verified), fm.ranking_key(missing))

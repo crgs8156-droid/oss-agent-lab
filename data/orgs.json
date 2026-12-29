@@ -15,11 +15,11 @@
       "spdxId": "MIT"
     },
     "pushedAt": "2026-12-28T22:40:52Z",
-    "unknown_pr_count": 4,
-    "unknown_pr_merge_rate": 0.0,
+    "external_pr_count": 28,
+    "external_pr_merge_rate": 0.75,
     "low_sample": false,
-    "median_first_response_hours": 0.5105555555555555,
-    "responded_pr_count": 2,
+    "median_first_response_hours": 7.193333333333333,
+    "responded_pr_count": 25,
     "truncated_pr_count": 0,
     "hasSecurityPolicy": true,
     "open_issues": 0,
@@ -34,9 +34,9 @@
     "device_safe": true,
     "status": "ACTIVE",
     "block_reasons": [],
-    "contributor_score": 39.88,
+    "contributor_score": 64.63,
     "response_speed": "FAST_<24H",
-    "updated_at": "2026-12-29T15:25:44.724464+00:00"
+    "updated_at": "2026-12-29T15:28:56.829956+00:00"
   },
   {
     "repo": "ansible/ansible",
@@ -54,11 +54,11 @@
       "spdxId": "GPL-3.0"
     },
     "pushedAt": "2026-12-23T16:45:55Z",
-    "unknown_pr_count": 8,
-    "unknown_pr_merge_rate": 0.0,
+    "external_pr_count": 17,
+    "external_pr_merge_rate": 0.23529411764705882,
     "low_sample": false,
-    "median_first_response_hours": 0.058888888888888886,
-    "responded_pr_count": 8,
+    "median_first_response_hours": 0.09222222222222223,
+    "responded_pr_count": 16,
     "truncated_pr_count": 0,
     "hasSecurityPolicy": true,
     "open_issues": 0,
@@ -73,9 +73,9 @@
     "device_safe": true,
     "status": "ACTIVE",
     "block_reasons": [],
-    "contributor_score": 39.14,
+    "contributor_score": 48.52,
     "response_speed": "FAST_<24H",
-    "updated_at": "2026-12-29T15:25:46.424316+00:00"
+    "updated_at": "2026-12-29T15:28:58.554951+00:00"
   },
   {
     "repo": "apache/airflow",
@@ -93,11 +93,11 @@
       "spdxId": "Apache-2.0"
     },
     "pushedAt": "2026-12-29T14:36:32Z",
-    "unknown_pr_count": 0,
-    "unknown_pr_merge_rate": null,
-    "low_sample": true,
-    "median_first_response_hours": null,
-    "responded_pr_count": 0,
+    "external_pr_count": 11,
+    "external_pr_merge_rate": 0.9090909090909091,
+    "low_sample": false,
+    "median_first_response_hours": 45.024166666666666,
+    "responded_pr_count": 11,
     "truncated_pr_count": 0,
     "hasSecurityPolicy": true,
     "open_issues": 93,
@@ -112,9 +112,9 @@
     "device_safe": true,
     "status": "ACTIVE",
     "block_reasons": [],
-    "contributor_score": 62.9,
-    "response_speed": "UNKNOWN",
-    "updated_at": "2026-12-29T15:25:47.894131+00:00"
+    "contributor_score": 75.46,
+    "response_speed": "MODERATE_<72H",
+    "updated_at": "2026-12-29T15:29:00.635608+00:00"
   },
   {
     "repo": "astral-sh/ruff",
@@ -132,11 +132,11 @@
       "spdxId": "MIT"
     },
     "pushedAt": "2026-12-27T17:51:58Z",
-    "unknown_pr_count": 26,
-    "unknown_pr_merge_rate": 0.0,
+    "external_pr_count": 28,
+    "external_pr_merge_rate": 0.07142857142857142,
     "low_sample": false,
-    "median_first_response_hours": 0.42388888888888887,
-    "responded_pr_count": 2,
+    "median_first_response_hours": 0.6588888888888889,
+    "responded_pr_count": 3,
     "truncated_pr_count": 0,
     "hasSecurityPolicy": false,
     "open_issues": 2,
@@ -151,9 +151,9 @@
     "device_safe": true,
     "status": "ACTIVE",
     "block_reasons": [],
-    "contributor_score": 39.57,
+    "contributor_score": 42.19,
     "response_speed": "FAST_<24H",
-    "updated_at": "2026-12-29T15:25:49.313213+00:00"
+    "updated_at": "2026-12-29T15:29:02.003962+00:00"
   },
   {
     "repo": "containerd/containerd",
@@ -171,11 +171,11 @@
       "spdxId": "Apache-2.0"
     },
     "pushedAt": "2026-12-29T06:01:01Z",
-    "unknown_pr_count": 8,
-    "unknown_pr_merge_rate": 0.0,
+    "external_pr_count": 12,
+    "external_pr_merge_rate": 0.25,
     "low_sample": false,
-    "median_first_response_hours": 44.003055555555555,
-    "responded_pr_count": 5,
+    "median_first_response_hours": 26.523611111111112,
+    "responded_pr_count": 8,
     "truncated_pr_count": 0,
     "hasSecurityPolicy": false,
     "open_issues": 0,
@@ -190,9 +190,9 @@
     "device_safe": true,
     "status": "ACTIVE",
     "block_reasons": [],
-    "contributor_score": 27.42,
+    "contributor_score": 40.48,
     "response_speed": "MODERATE_<72H",
-    "updated_at": "2026-12-29T15:25:50.879693+00:00"
+    "updated_at": "2026-12-29T15:29:04.058454+00:00"
   },
   {
     "repo": "denoland/deno",
@@ -210,11 +210,11 @@
       "spdxId": "MIT"
     },
     "pushedAt": "2026-12-28T13:46:07Z",
-    "unknown_pr_count": 9,
-    "unknown_pr_merge_rate": 0.0,
+    "external_pr_count": 14,
+    "external_pr_merge_rate": 0.14285714285714285,
     "low_sample": false,
-    "median_first_response_hours": 370.0565277777778,
-    "responded_pr_count": 8,
+    "median_first_response_hours": 29.735833333333332,
+    "responded_pr_count": 4,
     "truncated_pr_count": 0,
     "hasSecurityPolicy": true,
     "open_issues": 0,
@@ -231,9 +231,9 @@
     "block_reasons": [
       "Binary-Artifacts"
     ],
-    "contributor_score": 13.72,
-    "response_speed": "SLOW",
-    "updated_at": "2026-12-29T15:25:52.024533+00:00"
+    "contributor_score": 29.08,
+    "response_speed": "MODERATE_<72H",
+    "updated_at": "2026-12-29T15:29:05.420126+00:00"
   },
   {
     "repo": "envoyproxy/envoy",
@@ -251,11 +251,11 @@
       "spdxId": "Apache-2.0"
     },
     "pushedAt": "2026-12-29T13:49:40Z",
-    "unknown_pr_count": 1,
-    "unknown_pr_merge_rate": 0.0,
+    "external_pr_count": 19,
+    "external_pr_merge_rate": 0.8421052631578947,
     "low_sample": false,
-    "median_first_response_hours": 48.375,
-    "responded_pr_count": 1,
+    "median_first_response_hours": 47.886944444444445,
+    "responded_pr_count": 19,
     "truncated_pr_count": 0,
     "hasSecurityPolicy": true,
     "open_issues": 1039,
@@ -270,9 +270,9 @@
     "device_safe": true,
     "status": "ACTIVE",
     "block_reasons": [],
-    "contributor_score": 39.89,
+    "contributor_score": 73.63,
     "response_speed": "MODERATE_<72H",
-    "updated_at": "2026-12-29T15:25:54.257210+00:00"
+    "updated_at": "2026-12-29T15:29:07.736579+00:00"
   },
   {
     "repo": "eslint/eslint",
@@ -290,11 +290,11 @@
       "spdxId": "MIT"
     },
     "pushedAt": "2026-12-29T14:15:14Z",
-    "unknown_pr_count": 10,
-    "unknown_pr_merge_rate": 0.0,
+    "external_pr_count": 28,
+    "external_pr_merge_rate": 0.6071428571428571,
     "low_sample": false,
-    "median_first_response_hours": 2.433611111111111,
-    "responded_pr_count": 9,
+    "median_first_response_hours": 3.3033333333333332,
+    "responded_pr_count": 27,
     "truncated_pr_count": 0,
     "hasSecurityPolicy": false,
     "open_issues": 1,
@@ -309,9 +309,9 @@
     "device_safe": true,
     "status": "ACTIVE",
     "block_reasons": [],
-    "contributor_score": 37.8,
+    "contributor_score": 61.36,
     "response_speed": "FAST_<24H",
-    "updated_at": "2026-12-29T15:25:56.151881+00:00"
+    "updated_at": "2026-12-29T15:29:09.619996+00:00"
   },
   {
     "repo": "expressjs/express",
@@ -329,11 +329,11 @@
       "spdxId": "MIT"
     },
     "pushedAt": "2026-12-29T03:37:30Z",
-    "unknown_pr_count": 12,
-    "unknown_pr_merge_rate": 0.0,
+    "external_pr_count": 30,
+    "external_pr_merge_rate": 0.16666666666666666,
     "low_sample": false,
-    "median_first_response_hours": 93.87291666666667,
-    "responded_pr_count": 12,
+    "median_first_response_hours": 79.66875,
+    "responded_pr_count": 30,
     "truncated_pr_count": 0,
     "hasSecurityPolicy": false,
     "open_issues": 1,
@@ -348,9 +348,9 @@
     "device_safe": true,
     "status": "ACTIVE",
     "block_reasons": [],
-    "contributor_score": 24.19,
+    "contributor_score": 31.55,
     "response_speed": "SLOW",
-    "updated_at": "2026-12-29T15:25:57.814581+00:00"
+    "updated_at": "2026-12-29T15:29:11.382174+00:00"
   },
   {
     "repo": "godotengine/godot",
@@ -368,11 +368,11 @@
       "spdxId": "MIT"
     },
     "pushedAt": "2026-12-27T14:14:55Z",
-    "unknown_pr_count": 6,
-    "unknown_pr_merge_rate": 0.0,
+    "external_pr_count": 24,
+    "external_pr_merge_rate": 0.5,
     "low_sample": false,
-    "median_first_response_hours": 0.09944444444444445,
-    "responded_pr_count": 5,
+    "median_first_response_hours": 10.338333333333333,
+    "responded_pr_count": 21,
     "truncated_pr_count": 0,
     "hasSecurityPolicy": false,
     "open_issues": 0,
@@ -387,8 +387,8 @@
     "device_safe": true,
     "status": "ACTIVE",
     "block_reasons": [],
-    "contributor_score": 35.5,
+    "contributor_score": 48.07,
     "response_speed": "FAST_<24H",
-    "updated_at": "2026-12-29T15:25:59.604276+00:00"
+    "updated_at": "2026-12-29T15:29:13.263218+00:00"
   }
 ]
