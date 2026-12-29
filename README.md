@@ -1,5 +1,7 @@
 # oss-agent-lab
 
+[Contributor seeds](seeds.yaml) · [Audit and selection criteria](research/seed-audit.md) · [Issue and CI evidence](research/seed-evidence.csv)
+
 ## Contributing with minimal device exposure
 
 [Compare projects and check the evidence](research/README.md) · [Full screening log](research/screening.csv)

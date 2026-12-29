@@ -1,0 +1,78 @@
+original,canonical,stars,tier,disposition,reason
+python/cpython,python/cpython,77039,tier_1_flagship,keep,retained
+django/django,django/django,90433,tier_1_flagship,drop,flagship cap and contributor fit
+numpy/numpy,numpy/numpy,33802,tier_1_flagship,drop,license needs review
+pandas-dev/pandas,pandas-dev/pandas,51011,tier_1_flagship,keep,retained
+scipy/scipy,scipy/scipy,15375,tier_2_midsize,keep,retained
+matplotlib/matplotlib,matplotlib/matplotlib,23608,tier_1_flagship,drop,license needs review
+scikit-learn/scikit-learn,scikit-learn/scikit-learn,68804,tier_1_flagship,drop,flagship cap and contributor fit
+jupyter/notebook,jupyter/notebook,13519,tier_2_midsize,keep,retained
+ipython/ipython,ipython/ipython,16830,tier_2_midsize,keep,retained
+pytest-dev/pytest,pytest-dev/pytest,15107,tier_2_midsize,keep,retained
+pallets/flask,pallets/flask,73840,tier_1_flagship,drop,flagship cap and contributor fit
+pypa/pip,pypa/pip,10365,tier_2_midsize,keep,retained
+sphinx-doc/sphinx,sphinx-doc/sphinx,8132,tier_2_midsize,keep,retained
+mkdocs/mkdocs,mkdocs/mkdocs,22624,tier_1_flagship,drop,no recent push
+psf/requests,psf/requests,55078,tier_1_flagship,drop,flagship cap and contributor fit
+fastapi/fastapi,fastapi/fastapi,105903,tier_1_flagship,drop,flagship cap and contributor fit
+astral-sh/ruff,astral-sh/ruff,52301,tier_1_flagship,keep,retained
+pydantic/pydantic,pydantic/pydantic,30542,tier_1_flagship,drop,flagship cap and contributor fit
+rust-lang/rust,rust-lang/rust,122443,tier_1_flagship,keep,retained
+golang/go,golang/go,138723,tier_1_flagship,drop,flagship cap and contributor fit
+nodejs/node,nodejs/node,122803,tier_1_flagship,keep,retained
+denoland/deno,denoland/deno,109142,tier_1_flagship,keep,retained
+ruby/ruby,ruby/ruby,23954,tier_1_flagship,drop,license needs review
+php/php-src,php/php-src,42071,tier_1_flagship,drop,flagship cap and contributor fit
+dotnet/runtime,dotnet/runtime,18578,tier_2_midsize,keep,retained
+microsoft/vscode,microsoft/vscode,194857,tier_1_flagship,keep,retained
+github/docs,github/docs,21857,tier_1_flagship,drop,content license
+mdn/content,mdn/content,11255,tier_2_midsize,drop,content license
+freeCodeCamp/freeCodeCamp,freeCodeCamp/freeCodeCamp,460702,tier_1_flagship,drop,flagship cap and contributor fit
+facebook/react,react/react,251698,tier_1_flagship,keep,retained
+vuejs/core,vuejs/core,55588,tier_1_flagship,keep,retained
+angular/angular,angular/angular,101660,tier_1_flagship,keep,retained
+sveltejs/svelte,sveltejs/svelte,90543,tier_1_flagship,keep,retained
+vitejs/vite,vitejs/vite,85126,tier_1_flagship,drop,flagship cap and contributor fit
+eslint/eslint,eslint/eslint,27838,tier_1_flagship,keep,retained
+webpack/webpack,webpack/webpack,66028,tier_1_flagship,drop,flagship cap and contributor fit
+babel/babel,babel/babel,44118,tier_1_flagship,drop,flagship cap and contributor fit
+pnpm/pnpm,pnpm/pnpm,37397,tier_1_flagship,keep,retained
+yarnpkg/berry,yarnpkg/berry,8184,tier_2_midsize,keep,retained
+vercel/next.js,vercel/next.js,144187,tier_1_flagship,keep,retained
+expressjs/express,expressjs/express,69965,tier_1_flagship,keep,retained
+electron/electron,electron/electron,124708,tier_1_flagship,drop,flagship cap and contributor fit
+laravel/framework,laravel/framework,35434,tier_1_flagship,drop,flagship cap and contributor fit
+rails/rails,rails/rails,59303,tier_1_flagship,drop,flagship cap and contributor fit
+spring-projects/spring-boot,spring-projects/spring-boot,82165,tier_1_flagship,drop,flagship cap and contributor fit
+apache/airflow,apache/airflow,48115,tier_1_flagship,keep,retained
+kubernetes/website,kubernetes/website,5468,tier_2_midsize,drop,content license
+docker/docs,docker/docs,4717,tier_2_midsize,keep,retained
+prometheus/prometheus,prometheus/prometheus,68523,tier_1_flagship,keep,retained
+grafana/grafana,grafana/grafana,78642,tier_1_flagship,keep,retained
+open-telemetry/opentelemetry.io,open-telemetry/opentelemetry.io,1018,tier_3_emerging,drop,content license
+helm/helm,helm/helm,30845,tier_1_flagship,keep,retained
+istio/istio,istio/istio,38653,tier_1_flagship,keep,retained
+envoyproxy/envoy,envoyproxy/envoy,29482,tier_1_flagship,keep,retained
+containerd/containerd,containerd/containerd,21662,tier_1_flagship,keep,retained
+moby/moby,moby/moby,72552,tier_1_flagship,keep,retained
+ansible/ansible,ansible/ansible,72205,tier_1_flagship,keep,retained
+hashicorp/terraform,hashicorp/terraform,50672,tier_1_flagship,drop,license needs review
+Homebrew/brew,Homebrew/brew,50666,tier_1_flagship,drop,flagship cap and contributor fit
+git/git,git/git,65024,tier_1_flagship,drop,license needs review
+curl/curl,curl/curl,43920,tier_1_flagship,drop,license needs review
+openssl/openssl,openssl/openssl,31815,tier_1_flagship,drop,flagship cap and contributor fit
+sigstore/cosign,sigstore/cosign,6578,tier_2_midsize,keep,retained
+OWASP/CheatSheetSeries,OWASP/CheatSheetSeries,34697,tier_1_flagship,drop,content license
+ossf/scorecard,ossf/scorecard,5979,tier_2_midsize,keep,retained
+godotengine/godot,godotengine/godot,123160,tier_1_flagship,keep,retained
+huggingface/transformers,huggingface/transformers,170500,tier_1_flagship,keep,retained
+pytorch/pytorch,pytorch/pytorch,106551,tier_1_flagship,drop,license needs review
+tensorflow/tensorflow,tensorflow/tensorflow,200446,tier_1_flagship,drop,flagship cap and contributor fit
+opencv/opencv,opencv/opencv,92254,tier_1_flagship,keep,retained
+elastic/elasticsearch,elastic/elasticsearch,79690,tier_1_flagship,drop,license needs review
+redis/redis,redis/redis,78188,tier_1_flagship,drop,license needs review
+sqlite/sqlite,sqlite/sqlite,11488,tier_2_midsize,drop,public domain mirror
+neovim/neovim,neovim/neovim,104646,tier_1_flagship,drop,license needs review
+jekyll/jekyll,jekyll/jekyll,51851,tier_1_flagship,drop,flagship cap and contributor fit
+gohugoio/hugo,gohugoio/hugo,91109,tier_1_flagship,drop,flagship cap and contributor fit
+docusaurus/docusaurus,meta/docusaurus,67022,tier_1_flagship,drop,flagship cap and contributor fit

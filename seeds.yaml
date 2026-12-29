@@ -1,0 +1,822 @@
+- repo: "angular/angular"
+  tier: tier_1_flagship
+  bucket: beginner_friendly_unknowns
+  primary_language: TypeScript
+  domain_tags: ["frontend", "framework"]
+  gsoc_years: []
+- repo: "ansible/ansible"
+  tier: tier_1_flagship
+  bucket: beginner_friendly_unknowns
+  primary_language: Python
+  domain_tags: ["automation", "infrastructure"]
+  gsoc_years: []
+- repo: "apache/airflow"
+  tier: tier_1_flagship
+  bucket: beginner_friendly_unknowns
+  primary_language: Python
+  domain_tags: ["data", "orchestration"]
+  gsoc_years: []
+- repo: "astral-sh/ruff"
+  tier: tier_1_flagship
+  bucket: beginner_friendly_unknowns
+  primary_language: Rust
+  domain_tags: ["linting", "formatting"]
+  gsoc_years: []
+- repo: "containerd/containerd"
+  tier: tier_1_flagship
+  bucket: beginner_friendly_unknowns
+  primary_language: Go
+  domain_tags: ["containers", "runtime"]
+  gsoc_years: []
+- repo: "denoland/deno"
+  tier: tier_1_flagship
+  bucket: beginner_friendly_unknowns
+  primary_language: Rust
+  domain_tags: ["runtime", "javascript"]
+  gsoc_years: []
+- repo: "envoyproxy/envoy"
+  tier: tier_1_flagship
+  bucket: beginner_friendly_unknowns
+  primary_language: C++
+  domain_tags: ["proxy", "networking"]
+  gsoc_years: []
+- repo: "eslint/eslint"
+  tier: tier_1_flagship
+  bucket: beginner_friendly_unknowns
+  primary_language: JavaScript
+  domain_tags: ["linting", "tooling"]
+  gsoc_years: []
+- repo: "expressjs/express"
+  tier: tier_1_flagship
+  bucket: beginner_friendly_unknowns
+  primary_language: JavaScript
+  domain_tags: ["web", "backend"]
+  gsoc_years: []
+- repo: "godotengine/godot"
+  tier: tier_1_flagship
+  bucket: beginner_friendly_unknowns
+  primary_language: C++
+  domain_tags: ["games", "engine"]
+  gsoc_years: []
+- repo: "grafana/grafana"
+  tier: tier_1_flagship
+  bucket: beginner_friendly_unknowns
+  primary_language: Go
+  domain_tags: ["monitoring", "dashboards"]
+  gsoc_years: []
+- repo: "helm/helm"
+  tier: tier_1_flagship
+  bucket: beginner_friendly_unknowns
+  primary_language: Go
+  domain_tags: ["kubernetes", "packages"]
+  gsoc_years: []
+- repo: "huggingface/transformers"
+  tier: tier_1_flagship
+  bucket: beginner_friendly_unknowns
+  primary_language: Python
+  domain_tags: ["ml", "models"]
+  gsoc_years: []
+- repo: "istio/istio"
+  tier: tier_1_flagship
+  bucket: beginner_friendly_unknowns
+  primary_language: Go
+  domain_tags: ["networking", "kubernetes"]
+  gsoc_years: []
+- repo: "microsoft/vscode"
+  tier: tier_1_flagship
+  bucket: beginner_friendly_unknowns
+  primary_language: TypeScript
+  domain_tags: ["editor", "tooling"]
+  gsoc_years: []
+- repo: "moby/moby"
+  tier: tier_1_flagship
+  bucket: beginner_friendly_unknowns
+  primary_language: Go
+  domain_tags: ["containers", "runtime"]
+  gsoc_years: []
+- repo: "nodejs/node"
+  tier: tier_1_flagship
+  bucket: beginner_friendly_unknowns
+  primary_language: JavaScript
+  domain_tags: ["runtime", "javascript"]
+  gsoc_years: []
+- repo: "opencv/opencv"
+  tier: tier_1_flagship
+  bucket: gsoc_recurring
+  primary_language: C++
+  domain_tags: ["vision", "imaging"]
+  gsoc_years: [2024, 2025]
+- repo: "pandas-dev/pandas"
+  tier: tier_1_flagship
+  bucket: beginner_friendly_unknowns
+  primary_language: Python
+  domain_tags: ["data", "analytics"]
+  gsoc_years: []
+- repo: "pnpm/pnpm"
+  tier: tier_1_flagship
+  bucket: beginner_friendly_unknowns
+  primary_language: Rust
+  domain_tags: ["packages", "cli"]
+  gsoc_years: []
+- repo: "prometheus/prometheus"
+  tier: tier_1_flagship
+  bucket: beginner_friendly_unknowns
+  primary_language: Go
+  domain_tags: ["monitoring", "metrics"]
+  gsoc_years: []
+- repo: "python/cpython"
+  tier: tier_1_flagship
+  bucket: gsoc_recurring
+  primary_language: Python
+  domain_tags: ["runtime", "language"]
+  gsoc_years: [2024, 2025, 2026]
+- repo: "react/react"
+  tier: tier_1_flagship
+  bucket: beginner_friendly_unknowns
+  primary_language: JavaScript
+  domain_tags: ["frontend", "ui"]
+  gsoc_years: []
+- repo: "rust-lang/rust"
+  tier: tier_1_flagship
+  bucket: gsoc_recurring
+  primary_language: Rust
+  domain_tags: ["compiler", "language"]
+  gsoc_years: [2024, 2025, 2026]
+- repo: "sveltejs/svelte"
+  tier: tier_1_flagship
+  bucket: beginner_friendly_unknowns
+  primary_language: JavaScript
+  domain_tags: ["frontend", "compiler"]
+  gsoc_years: []
+- repo: "vercel/next.js"
+  tier: tier_1_flagship
+  bucket: beginner_friendly_unknowns
+  primary_language: JavaScript
+  domain_tags: ["frontend", "framework"]
+  gsoc_years: []
+- repo: "vuejs/core"
+  tier: tier_1_flagship
+  bucket: beginner_friendly_unknowns
+  primary_language: TypeScript
+  domain_tags: ["frontend", "ui"]
+  gsoc_years: []
+- repo: "apache/answer"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Go
+  domain_tags: ["community", "web"]
+  gsoc_years: []
+- repo: "apache/brpc"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: C++
+  domain_tags: ["networking", "rpc"]
+  gsoc_years: []
+- repo: "apache/datafusion"
+  tier: tier_2_midsize
+  bucket: gsoc_2027_candidates
+  primary_language: Rust
+  domain_tags: ["database", "analytics"]
+  gsoc_years: [2025]
+- repo: "apple/foundationdb"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: C++
+  domain_tags: ["database", "distributed"]
+  gsoc_years: []
+- repo: "ArduPilot/ardupilot"
+  tier: tier_2_midsize
+  bucket: gsoc_recurring
+  primary_language: C++
+  domain_tags: ["robotics", "autopilot"]
+  gsoc_years: [2024, 2025, 2026]
+- repo: "Automattic/harper"
+  tier: tier_2_midsize
+  bucket: beginner_friendly_unknowns
+  primary_language: Rust
+  domain_tags: ["grammar", "linting"]
+  gsoc_years: []
+- repo: "beetbox/beets"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Python
+  domain_tags: ["audio", "metadata"]
+  gsoc_years: []
+- repo: "bloomberg/memray"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Python
+  domain_tags: ["profiling", "memory"]
+  gsoc_years: []
+- repo: "boa-dev/boa"
+  tier: tier_2_midsize
+  bucket: gsoc_2027_candidates
+  primary_language: Rust
+  domain_tags: ["javascript", "runtime"]
+  gsoc_years: [2026]
+- repo: "crossbeam-rs/crossbeam"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Rust
+  domain_tags: ["concurrency", "libraries"]
+  gsoc_years: []
+- repo: "crossplane/crossplane"
+  tier: tier_2_midsize
+  bucket: beginner_friendly_unknowns
+  primary_language: Go
+  domain_tags: ["infrastructure", "kubernetes"]
+  gsoc_years: []
+- repo: "cupy/cupy"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Python
+  domain_tags: ["gpu", "numerics"]
+  gsoc_years: []
+- repo: "dexidp/dex"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Go
+  domain_tags: ["identity", "authentication"]
+  gsoc_years: []
+- repo: "diesel-rs/diesel"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Rust
+  domain_tags: ["database", "orm"]
+  gsoc_years: []
+- repo: "docker/docs"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Markdown
+  domain_tags: ["containers", "documentation"]
+  gsoc_years: []
+- repo: "dotnet/runtime"
+  tier: tier_2_midsize
+  bucket: beginner_friendly_unknowns
+  primary_language: C#
+  domain_tags: ["runtime", "libraries"]
+  gsoc_years: []
+- repo: "ent/ent"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Go
+  domain_tags: ["database", "orm"]
+  gsoc_years: []
+- repo: "FEX-Emu/FEX"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: C++
+  domain_tags: ["emulation", "runtime"]
+  gsoc_years: []
+- repo: "gfx-rs/wgpu"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Rust
+  domain_tags: ["graphics", "rendering"]
+  gsoc_years: []
+- repo: "gnuradio/gnuradio"
+  tier: tier_2_midsize
+  bucket: gsoc_recurring
+  primary_language: C++
+  domain_tags: ["radio", "signals"]
+  gsoc_years: [2024, 2025, 2026]
+- repo: "google-deepmind/mujoco"
+  tier: tier_2_midsize
+  bucket: gsoc_2027_candidates
+  primary_language: C++
+  domain_tags: ["simulation", "robotics"]
+  gsoc_years: [2025]
+- repo: "google/benchmark"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: C++
+  domain_tags: ["testing", "performance"]
+  gsoc_years: []
+- repo: "google/go-github"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Go
+  domain_tags: ["api", "client"]
+  gsoc_years: []
+- repo: "graphql/graphiql"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: TypeScript
+  domain_tags: ["api", "editor"]
+  gsoc_years: []
+- repo: "ipython/ipython"
+  tier: tier_2_midsize
+  bucket: beginner_friendly_unknowns
+  primary_language: Python
+  domain_tags: ["shell", "notebooks"]
+  gsoc_years: []
+- repo: "jupyter/notebook"
+  tier: tier_2_midsize
+  bucket: beginner_friendly_unknowns
+  primary_language: Jupyter Notebook
+  domain_tags: ["notebooks", "education"]
+  gsoc_years: []
+- repo: "jupyterlab/jupyterlab"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: TypeScript
+  domain_tags: ["notebooks", "data"]
+  gsoc_years: []
+- repo: "lancedb/lancedb"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Rust
+  domain_tags: ["database", "search"]
+  gsoc_years: []
+- repo: "lightgbm-org/LightGBM"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: C++
+  domain_tags: ["ml", "training"]
+  gsoc_years: []
+- repo: "meshery/meshery"
+  tier: tier_2_midsize
+  bucket: gsoc_recurring
+  primary_language: Go
+  domain_tags: ["infrastructure", "cloud"]
+  gsoc_years: [2025, 2026]
+- repo: "NVIDIA/cudf"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: C++
+  domain_tags: ["gpu", "data"]
+  gsoc_years: []
+- repo: "opencv/opencv_contrib"
+  tier: tier_2_midsize
+  bucket: gsoc_recurring
+  primary_language: C++
+  domain_tags: ["vision", "imaging"]
+  gsoc_years: [2024, 2025]
+- repo: "openvinotoolkit/openvino"
+  tier: tier_2_midsize
+  bucket: gsoc_recurring
+  primary_language: C++
+  domain_tags: ["ml", "inference"]
+  gsoc_years: [2024, 2025, 2026]
+- repo: "ossf/scorecard"
+  tier: tier_2_midsize
+  bucket: beginner_friendly_unknowns
+  primary_language: Go
+  domain_tags: ["security", "automation"]
+  gsoc_years: []
+- repo: "pion/webrtc"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Go
+  domain_tags: ["networking", "media"]
+  gsoc_years: []
+- repo: "playcanvas/engine"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: JavaScript
+  domain_tags: ["games", "graphics"]
+  gsoc_years: []
+- repo: "plotly/plotly.py"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Python
+  domain_tags: ["visualization", "charts"]
+  gsoc_years: []
+- repo: "prefix-dev/pixi"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Rust
+  domain_tags: ["packages", "cli"]
+  gsoc_years: []
+- repo: "PyO3/pyo3"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Rust
+  domain_tags: ["python", "bindings"]
+  gsoc_years: []
+- repo: "pyodide/pyodide"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Python
+  domain_tags: ["webassembly", "python"]
+  gsoc_years: []
+- repo: "pypa/pip"
+  tier: tier_2_midsize
+  bucket: beginner_friendly_unknowns
+  primary_language: Python
+  domain_tags: ["packages", "cli"]
+  gsoc_years: []
+- repo: "pytest-dev/pytest"
+  tier: tier_2_midsize
+  bucket: beginner_friendly_unknowns
+  primary_language: Python
+  domain_tags: ["testing", "automation"]
+  gsoc_years: []
+- repo: "quickwit-oss/quickwit"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Rust
+  domain_tags: ["search", "indexing"]
+  gsoc_years: []
+- repo: "rerun-io/rerun"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Rust
+  domain_tags: ["visualization", "robotics"]
+  gsoc_years: []
+- repo: "risingwavelabs/risingwave"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Rust
+  domain_tags: ["streaming", "database"]
+  gsoc_years: []
+- repo: "rqlite/rqlite"
+  tier: tier_2_midsize
+  bucket: beginner_friendly_unknowns
+  primary_language: Go
+  domain_tags: ["database", "distributed"]
+  gsoc_years: []
+- repo: "rust-lang/rust-analyzer"
+  tier: tier_2_midsize
+  bucket: gsoc_recurring
+  primary_language: Rust
+  domain_tags: ["editor", "tooling"]
+  gsoc_years: [2024, 2025, 2026]
+- repo: "rust-lang/rust-clippy"
+  tier: tier_2_midsize
+  bucket: gsoc_recurring
+  primary_language: Rust
+  domain_tags: ["linting", "compiler"]
+  gsoc_years: [2024, 2025, 2026]
+- repo: "scipy/scipy"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Python
+  domain_tags: ["science", "numerics"]
+  gsoc_years: []
+- repo: "SeaQL/sea-orm"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Rust
+  domain_tags: ["database", "orm"]
+  gsoc_years: []
+- repo: "sigstore/cosign"
+  tier: tier_2_midsize
+  bucket: beginner_friendly_unknowns
+  primary_language: Go
+  domain_tags: ["security", "signing"]
+  gsoc_years: []
+- repo: "sphinx-doc/sphinx"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Python
+  domain_tags: ["documentation", "tooling"]
+  gsoc_years: []
+- repo: "stdlib-js/stdlib"
+  tier: tier_2_midsize
+  bucket: gsoc_recurring
+  primary_language: JavaScript
+  domain_tags: ["numerics", "libraries"]
+  gsoc_years: [2024, 2025, 2026]
+- repo: "thanos-io/thanos"
+  tier: tier_2_midsize
+  bucket: beginner_friendly_unknowns
+  primary_language: Go
+  domain_tags: ["monitoring", "metrics"]
+  gsoc_years: []
+- repo: "transact-rs/sqlx"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Rust
+  domain_tags: ["database", "sql"]
+  gsoc_years: []
+- repo: "VictoriaMetrics/VictoriaMetrics"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Go
+  domain_tags: ["metrics", "database"]
+  gsoc_years: []
+- repo: "wasm-bindgen/wasm-bindgen"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Rust
+  domain_tags: ["webassembly", "bindings"]
+  gsoc_years: []
+- repo: "WasmEdge/WasmEdge"
+  tier: tier_2_midsize
+  bucket: beginner_friendly_unknowns
+  primary_language: C++
+  domain_tags: ["webassembly", "runtime"]
+  gsoc_years: []
+- repo: "web-infra-dev/rspack"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: Rust
+  domain_tags: ["bundler", "tooling"]
+  gsoc_years: []
+- repo: "wesnoth/wesnoth"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: C++
+  domain_tags: ["games", "strategy"]
+  gsoc_years: []
+- repo: "xournalpp/xournalpp"
+  tier: tier_2_midsize
+  bucket: high_velocity_midsize
+  primary_language: C++
+  domain_tags: ["notes", "desktop"]
+  gsoc_years: []
+- repo: "yarnpkg/berry"
+  tier: tier_2_midsize
+  bucket: beginner_friendly_unknowns
+  primary_language: TypeScript
+  domain_tags: ["packages", "cli"]
+  gsoc_years: []
+- repo: "ada-url/ada"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: C++
+  domain_tags: ["url", "parsing"]
+  gsoc_years: []
+- repo: "all-contributors/app"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: JavaScript
+  domain_tags: ["automation", "community"]
+  gsoc_years: []
+- repo: "antvis/AVA"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: TypeScript
+  domain_tags: ["visualization", "analytics"]
+  gsoc_years: []
+- repo: "carvel-dev/ytt"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Go
+  domain_tags: ["yaml", "templating"]
+  gsoc_years: []
+- repo: "cursorless-dev/cursorless"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: TypeScript
+  domain_tags: ["accessibility", "editor"]
+  gsoc_years: []
+- repo: "django-helpdesk/django-helpdesk"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Python
+  domain_tags: ["support", "web"]
+  gsoc_years: []
+- repo: "duckdb/duckdb-rs"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Rust
+  domain_tags: ["database", "bindings"]
+  gsoc_years: []
+- repo: "ducktors/turborepo-remote-cache"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: TypeScript
+  domain_tags: ["cache", "tooling"]
+  gsoc_years: []
+- repo: "eclipse-langium/langium"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: TypeScript
+  domain_tags: ["language", "tooling"]
+  gsoc_years: []
+- repo: "edgexfoundry/edgex-go"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Go
+  domain_tags: ["iot", "edge"]
+  gsoc_years: []
+- repo: "etesync/server"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Python
+  domain_tags: ["sync", "backend"]
+  gsoc_years: []
+- repo: "everydaythingssoftware/citadel"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Rust
+  domain_tags: ["ebooks", "desktop"]
+  gsoc_years: []
+- repo: "fastify/fastify-rate-limit"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: JavaScript
+  domain_tags: ["api", "middleware"]
+  gsoc_years: []
+- repo: "felix86-emu/felix86"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: C++
+  domain_tags: ["emulation", "runtime"]
+  gsoc_years: []
+- repo: "flowershow/flowershow"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: TypeScript
+  domain_tags: ["publishing", "markdown"]
+  gsoc_years: []
+- repo: "getsentry/sentry-react-native"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: TypeScript
+  domain_tags: ["monitoring", "mobile"]
+  gsoc_years: []
+- repo: "getstation/desktop-app"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: TypeScript
+  domain_tags: ["desktop", "productivity"]
+  gsoc_years: []
+- repo: "go-fuego/fuego"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Go
+  domain_tags: ["web", "api"]
+  gsoc_years: []
+- repo: "golang/geo"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Go
+  domain_tags: ["geography", "geometry"]
+  gsoc_years: []
+- repo: "Hipo/university-domains-list"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Python
+  domain_tags: ["education", "data"]
+  gsoc_years: []
+- repo: "libriscv/libriscv"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: C++
+  domain_tags: ["emulation", "runtime"]
+  gsoc_years: []
+- repo: "ludo-technologies/pyscn"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Go
+  domain_tags: ["analysis", "python"]
+  gsoc_years: []
+- repo: "lumen-oss/lux"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Rust
+  domain_tags: ["packages", "lua"]
+  gsoc_years: []
+- repo: "mex-memory/mex"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: TypeScript
+  domain_tags: ["tooling", "knowledge"]
+  gsoc_years: []
+- repo: "miracle-wm-org/miracle-wm"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: C++
+  domain_tags: ["desktop", "wayland"]
+  gsoc_years: []
+- repo: "mlco2/codecarbon"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Python
+  domain_tags: ["sustainability", "metrics"]
+  gsoc_years: []
+- repo: "mwmbl/mwmbl"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Python
+  domain_tags: ["search", "web"]
+  gsoc_years: []
+- repo: "NativeScript/nativescript-cli"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: JavaScript
+  domain_tags: ["mobile", "cli"]
+  gsoc_years: []
+- repo: "nextcloud/notes"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: JavaScript
+  domain_tags: ["notes", "productivity"]
+  gsoc_years: []
+- repo: "online-go/online-go.com"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: TypeScript
+  domain_tags: ["games", "web"]
+  gsoc_years: []
+- repo: "OpenChemistry/avogadrolibs"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: C++
+  domain_tags: ["chemistry", "visualization"]
+  gsoc_years: []
+- repo: "optiland/optiland"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Python
+  domain_tags: ["optics", "simulation"]
+  gsoc_years: []
+- repo: "Oxen-AI/Oxen"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Rust
+  domain_tags: ["data", "versioning"]
+  gsoc_years: []
+- repo: "pdf-rs/pdf"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Rust
+  domain_tags: ["documents", "parsing"]
+  gsoc_years: []
+- repo: "peggyjs/peggy"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: JavaScript
+  domain_tags: ["parsing", "compiler"]
+  gsoc_years: []
+- repo: "powertab/powertabeditor"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: C++
+  domain_tags: ["music", "editor"]
+  gsoc_years: []
+- repo: "prometheus/statsd_exporter"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Go
+  domain_tags: ["metrics", "monitoring"]
+  gsoc_years: []
+- repo: "PyTables/PyTables"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Python
+  domain_tags: ["storage", "data"]
+  gsoc_years: []
+- repo: "radius-project/radius"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Go
+  domain_tags: ["cloud", "deployment"]
+  gsoc_years: []
+- repo: "rbfx/rbfx"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: C++
+  domain_tags: ["games", "engine"]
+  gsoc_years: []
+- repo: "rulego/rulego"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Go
+  domain_tags: ["automation", "rules"]
+  gsoc_years: []
+- repo: "scverse/scvi-tools"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Python
+  domain_tags: ["data", "science"]
+  gsoc_years: []
+- repo: "smartcorelib/smartcore"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Rust
+  domain_tags: ["ml", "algorithms"]
+  gsoc_years: []
+- repo: "spinel-coop/rv"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Rust
+  domain_tags: ["packages", "ruby"]
+  gsoc_years: []
+- repo: "stackql/stackql"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Go
+  domain_tags: ["sql", "cloud"]
+  gsoc_years: []
+- repo: "tofuutils/tenv"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Go
+  domain_tags: ["cli", "infrastructure"]
+  gsoc_years: []
+- repo: "wemake-services/django-modern-rest"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Python
+  domain_tags: ["web", "api"]
+  gsoc_years: []
+- repo: "werf/nelm"
+  tier: tier_3_emerging
+  bucket: beginner_friendly_unknowns
+  primary_language: Go
+  domain_tags: ["kubernetes", "deployment"]
+  gsoc_years: []
