@@ -36,7 +36,38 @@
     "block_reasons": [],
     "contributor_score": 64.63,
     "response_speed": "FAST_<24H",
-    "updated_at": "2026-12-29T15:28:56.829956+00:00"
+    "updated_at": "2026-12-29T15:28:56.829956+00:00",
+    "ai_policy": "ALLOWED",
+    "ai_policy_source": "AGENTS.md",
+    "ai_policy_evidence": "## Environment",
+    "contributor_rules": {
+      "requires_cla": true,
+      "requires_dco": false,
+      "max_open_prs": null,
+      "requires_linked_issue": true
+    },
+    "demo_pr_structure": {
+      "has_template": true,
+      "required_sections": [
+        "PR Checklist",
+        "PR Type",
+        "What is the current behavior?",
+        "What is the new behavior?",
+        "Does this PR introduce a breaking change?",
+        "Other information"
+      ],
+      "checklist_items": [
+        "The commit message follows our guidelines: https://github.com/angular/angular/blob/main/contributing-docs/commit-message-guidelines.md",
+        "Tests for the changes have been added (for bug fixes / features)",
+        "Docs have been added / updated (for bug fixes / features)",
+        "Bugfix",
+        "Feature",
+        "Code style update (formatting, local variables)",
+        "Refactoring (no functional changes, no api changes)",
+        "Build related changes"
+      ]
+    },
+    "policy_scanned_at": "2026-12-29T15:32:10.335812+00:00"
   },
   {
     "repo": "ansible/ansible",
@@ -75,7 +106,22 @@
     "block_reasons": [],
     "contributor_score": 48.52,
     "response_speed": "FAST_<24H",
-    "updated_at": "2026-12-29T15:28:58.554951+00:00"
+    "updated_at": "2026-12-29T15:28:58.554951+00:00",
+    "ai_policy": "ALLOWED",
+    "ai_policy_source": "AGENTS.md",
+    "ai_policy_evidence": "# AGENTS.md",
+    "contributor_rules": {
+      "requires_cla": false,
+      "requires_dco": true,
+      "max_open_prs": null,
+      "requires_linked_issue": false
+    },
+    "demo_pr_structure": {
+      "has_template": true,
+      "required_sections": [],
+      "checklist_items": []
+    },
+    "policy_scanned_at": "2026-12-29T15:32:10.776841+00:00"
   },
   {
     "repo": "apache/airflow",
@@ -114,7 +160,26 @@
     "block_reasons": [],
     "contributor_score": 75.46,
     "response_speed": "MODERATE_<72H",
-    "updated_at": "2026-12-29T15:29:00.635608+00:00"
+    "updated_at": "2026-12-29T15:29:00.635608+00:00",
+    "ai_policy": "DISCLOSURE_REQUIRED",
+    "ai_policy_source": "AGENTS.md",
+    "ai_policy_evidence": "Retain the required Gen-AI disclosure and GitHub-message attribution; do not tag individuals outside the exceptions in the message guidance.",
+    "contributor_rules": {
+      "requires_cla": false,
+      "requires_dco": false,
+      "max_open_prs": null,
+      "requires_linked_issue": false
+    },
+    "demo_pr_structure": {
+      "has_template": true,
+      "required_sections": [
+        "Was generative AI tooling used to co-author this PR?"
+      ],
+      "checklist_items": [
+        "Yes (please specify the tool below)"
+      ]
+    },
+    "policy_scanned_at": "2026-12-29T15:32:11.200675+00:00"
   },
   {
     "repo": "astral-sh/ruff",
@@ -153,7 +218,25 @@
     "block_reasons": [],
     "contributor_score": 42.19,
     "response_speed": "FAST_<24H",
-    "updated_at": "2026-12-29T15:29:02.003962+00:00"
+    "updated_at": "2026-12-29T15:29:02.003962+00:00",
+    "ai_policy": "ALLOWED",
+    "ai_policy_source": "AGENTS.md",
+    "ai_policy_evidence": "# Ruff Repository",
+    "contributor_rules": {
+      "requires_cla": false,
+      "requires_dco": false,
+      "max_open_prs": null,
+      "requires_linked_issue": false
+    },
+    "demo_pr_structure": {
+      "has_template": true,
+      "required_sections": [
+        "Summary",
+        "Notes to reviewers"
+      ],
+      "checklist_items": []
+    },
+    "policy_scanned_at": "2026-12-29T15:32:11.590907+00:00"
   },
   {
     "repo": "containerd/containerd",
@@ -192,7 +275,27 @@
     "block_reasons": [],
     "contributor_score": 40.48,
     "response_speed": "MODERATE_<72H",
-    "updated_at": "2026-12-29T15:29:04.058454+00:00"
+    "updated_at": "2026-12-29T15:29:04.058454+00:00",
+    "ai_policy": "DISCLOSURE_REQUIRED",
+    "ai_policy_source": "CONTRIBUTING.md",
+    "ai_policy_evidence": "All AI-generated or AI-assisted submissions \u2014 whether code, PR descriptions, or comments \u2014 must be reviewed by the human author before being submitted.",
+    "contributor_rules": {
+      "requires_cla": false,
+      "requires_dco": false,
+      "max_open_prs": null,
+      "requires_linked_issue": false
+    },
+    "demo_pr_structure": {
+      "has_template": false,
+      "required_sections": [
+        "Summary",
+        "Linked Issue",
+        "Tests Run",
+        "AI Disclosure (if applicable)"
+      ],
+      "checklist_items": []
+    },
+    "policy_scanned_at": "2026-12-29T15:32:11.996544+00:00"
   },
   {
     "repo": "denoland/deno",
@@ -272,7 +375,22 @@
     "block_reasons": [],
     "contributor_score": 73.63,
     "response_speed": "MODERATE_<72H",
-    "updated_at": "2026-12-29T15:29:07.736579+00:00"
+    "updated_at": "2026-12-29T15:29:07.736579+00:00",
+    "ai_policy": "DISCLOSURE_REQUIRED",
+    "ai_policy_source": "CONTRIBUTING.md",
+    "ai_policy_evidence": "* Use of generative AI to assist in writing code or tests, as long as the submitter fully understands the code being submitted.",
+    "contributor_rules": {
+      "requires_cla": false,
+      "requires_dco": true,
+      "max_open_prs": null,
+      "requires_linked_issue": false
+    },
+    "demo_pr_structure": {
+      "has_template": true,
+      "required_sections": [],
+      "checklist_items": []
+    },
+    "policy_scanned_at": "2026-12-29T15:32:12.412807+00:00"
   },
   {
     "repo": "eslint/eslint",
@@ -311,7 +429,35 @@
     "block_reasons": [],
     "contributor_score": 61.36,
     "response_speed": "FAST_<24H",
-    "updated_at": "2026-12-29T15:29:09.619996+00:00"
+    "updated_at": "2026-12-29T15:29:09.619996+00:00",
+    "ai_policy": "DISCLOSURE_REQUIRED",
+    "ai_policy_source": "AGENTS.md",
+    "ai_policy_evidence": "ESLint's [AI Usage Policy](docs/src/contribute/ai-policy.md) requires that AI-assisted contributions be disclosed.",
+    "contributor_rules": {
+      "requires_cla": true,
+      "requires_dco": false,
+      "max_open_prs": null,
+      "requires_linked_issue": false
+    },
+    "demo_pr_structure": {
+      "has_template": true,
+      "required_sections": [
+        "Prerequisites checklist",
+        "AI acknowledgment",
+        "What is the purpose of this pull request? (put an \"X\" next to an item)",
+        "What changes did you make? (Give an overview)",
+        "Is there anything you'd like reviewers to focus on?"
+      ],
+      "checklist_items": [
+        "I have read the [contributing guidelines](https://github.com/eslint/eslint/blob/HEAD/CONTRIBUTING.md).",
+        "AI was _not_ used to generate this PR.",
+        "AI was used to write or edit the description of this PR (including translation).",
+        "AI was used to understand the codebase.",
+        "AI was used to write or edit the files in this PR.",
+        "**Required.** A human reviewed the changes in this PR before submission."
+      ]
+    },
+    "policy_scanned_at": "2026-12-29T15:32:12.837824+00:00"
   },
   {
     "repo": "expressjs/express",
@@ -350,7 +496,27 @@
     "block_reasons": [],
     "contributor_score": 31.55,
     "response_speed": "SLOW",
-    "updated_at": "2026-12-29T15:29:11.382174+00:00"
+    "updated_at": "2026-12-29T15:29:11.382174+00:00",
+    "ai_policy": "UNSPECIFIED",
+    "ai_policy_source": null,
+    "ai_policy_evidence": null,
+    "contributor_rules": {
+      "requires_cla": false,
+      "requires_dco": false,
+      "max_open_prs": null,
+      "requires_linked_issue": false
+    },
+    "demo_pr_structure": {
+      "has_template": false,
+      "required_sections": [
+        "Summary",
+        "Linked Issue",
+        "Tests Run",
+        "AI Disclosure (if applicable)"
+      ],
+      "checklist_items": []
+    },
+    "policy_scanned_at": "2026-12-29T15:32:13.260474+00:00"
   },
   {
     "repo": "godotengine/godot",
@@ -389,6 +555,387 @@
     "block_reasons": [],
     "contributor_score": 48.07,
     "response_speed": "FAST_<24H",
-    "updated_at": "2026-12-29T15:29:13.263218+00:00"
+    "updated_at": "2026-12-29T15:29:13.263218+00:00",
+    "ai_policy": "UNSPECIFIED",
+    "ai_policy_source": null,
+    "ai_policy_evidence": null,
+    "contributor_rules": {
+      "requires_cla": false,
+      "requires_dco": false,
+      "max_open_prs": null,
+      "requires_linked_issue": false
+    },
+    "demo_pr_structure": {
+      "has_template": true,
+      "required_sections": [
+        "Problem(s) solved by this PR",
+        "Additional information",
+        "Author disclosure"
+      ],
+      "checklist_items": []
+    },
+    "policy_scanned_at": "2026-12-29T15:32:13.585380+00:00"
+  },
+  {
+    "repo": "grafana/grafana",
+    "tier": "tier_1_flagship",
+    "bucket": "beginner_friendly_unknowns",
+    "primary_language": "Go",
+    "domain_tags": [
+      "monitoring",
+      "dashboards"
+    ],
+    "gsoc_years": [],
+    "stargazerCount": 78643,
+    "isArchived": false,
+    "licenseInfo": {
+      "spdxId": "AGPL-3.0"
+    },
+    "pushedAt": "2026-12-29T15:29:41Z",
+    "external_pr_count": 28,
+    "external_pr_merge_rate": 0.75,
+    "low_sample": false,
+    "median_first_response_hours": 19.21847222222222,
+    "responded_pr_count": 20,
+    "truncated_pr_count": 0,
+    "hasSecurityPolicy": false,
+    "open_issues": 34,
+    "scorecard_status": "NOT_INDEXED",
+    "security_score": null,
+    "scorecard_checks": {
+      "Dangerous-Workflow": null,
+      "Binary-Artifacts": null,
+      "Token-Permissions": null,
+      "Maintained": null
+    },
+    "device_safe": true,
+    "status": "ACTIVE",
+    "block_reasons": [],
+    "contributor_score": 70.88,
+    "response_speed": "FAST_<24H",
+    "updated_at": "2026-12-29T15:30:44.618091+00:00",
+    "ai_policy": "DISCLOSURE_REQUIRED",
+    "ai_policy_source": "AI_POLICY.md",
+    "ai_policy_evidence": "You must be able to explain your changes during review.",
+    "contributor_rules": {
+      "requires_cla": true,
+      "requires_dco": false,
+      "max_open_prs": 3,
+      "requires_linked_issue": false
+    },
+    "demo_pr_structure": {
+      "has_template": true,
+      "required_sections": [
+        "What is this feature?",
+        "Why do we need this feature?",
+        "Who is this feature for?",
+        "Which issue(s) does this PR fix?",
+        "Special notes for your reviewer"
+      ],
+      "checklist_items": [
+        "It works as expected from a user's perspective.",
+        "If this is a pre-GA feature, it is behind a feature toggle.",
+        "The docs are updated, and if this is a [notable improvement](https://grafana.com/docs/writers-toolkit/contribute/release-notes/#how-to-determine-if-content-belongs-in-whats-new), it's added to our [Wh"
+      ]
+    },
+    "policy_scanned_at": "2026-12-29T15:32:14.145218+00:00"
+  },
+  {
+    "repo": "helm/helm",
+    "tier": "tier_1_flagship",
+    "bucket": "beginner_friendly_unknowns",
+    "primary_language": "Go",
+    "domain_tags": [
+      "kubernetes",
+      "packages"
+    ],
+    "gsoc_years": [],
+    "stargazerCount": 30845,
+    "isArchived": false,
+    "licenseInfo": {
+      "spdxId": "Apache-2.0"
+    },
+    "pushedAt": "2026-12-25T21:32:23Z",
+    "external_pr_count": 24,
+    "external_pr_merge_rate": 0.16666666666666666,
+    "low_sample": false,
+    "median_first_response_hours": 5.343194444444444,
+    "responded_pr_count": 10,
+    "truncated_pr_count": 0,
+    "hasSecurityPolicy": true,
+    "open_issues": 34,
+    "scorecard_status": "INDEXED",
+    "security_score": 9.2,
+    "scorecard_checks": {
+      "Dangerous-Workflow": 10,
+      "Binary-Artifacts": 10,
+      "Token-Permissions": 10,
+      "Maintained": 10
+    },
+    "device_safe": true,
+    "status": "ACTIVE",
+    "block_reasons": [],
+    "contributor_score": 60.51,
+    "response_speed": "FAST_<24H",
+    "updated_at": "2026-12-29T15:30:46.867393+00:00",
+    "ai_policy": "ALLOWED",
+    "ai_policy_source": "AGENTS.md",
+    "ai_policy_evidence": "# AGENTS.md",
+    "contributor_rules": {
+      "requires_cla": false,
+      "requires_dco": true,
+      "max_open_prs": null,
+      "requires_linked_issue": true
+    },
+    "demo_pr_structure": {
+      "has_template": true,
+      "required_sections": [
+        "What this PR does / why we need it",
+        "Special notes for your reviewer",
+        "If applicable"
+      ],
+      "checklist_items": [
+        "this PR contains user facing changes (the `docs needed` label should be applied if so)",
+        "this PR contains unit tests",
+        "this PR has been tested for backwards compatibility"
+      ]
+    },
+    "policy_scanned_at": "2026-12-29T15:32:14.561194+00:00"
+  },
+  {
+    "repo": "huggingface/transformers",
+    "tier": "tier_1_flagship",
+    "bucket": "beginner_friendly_unknowns",
+    "primary_language": "Python",
+    "domain_tags": [
+      "ml",
+      "models"
+    ],
+    "gsoc_years": [],
+    "stargazerCount": 170500,
+    "isArchived": false,
+    "licenseInfo": {
+      "spdxId": "Apache-2.0"
+    },
+    "pushedAt": "2026-12-29T15:27:00Z",
+    "external_pr_count": 22,
+    "external_pr_merge_rate": 0.6363636363636364,
+    "low_sample": false,
+    "median_first_response_hours": 55.76861111111111,
+    "responded_pr_count": 21,
+    "truncated_pr_count": 0,
+    "hasSecurityPolicy": true,
+    "open_issues": 0,
+    "scorecard_status": "INDEXED",
+    "security_score": 6.2,
+    "scorecard_checks": {
+      "Dangerous-Workflow": 10,
+      "Binary-Artifacts": 10,
+      "Token-Permissions": 0,
+      "Maintained": 10
+    },
+    "device_safe": true,
+    "status": "ACTIVE",
+    "block_reasons": [],
+    "contributor_score": 45.38,
+    "response_speed": "MODERATE_<72H",
+    "updated_at": "2026-12-29T15:30:48.710620+00:00",
+    "ai_policy": "ALLOWED",
+    "ai_policy_source": "AGENTS.md",
+    "ai_policy_evidence": "## Commands",
+    "contributor_rules": {
+      "requires_cla": false,
+      "requires_dco": false,
+      "max_open_prs": null,
+      "requires_linked_issue": true
+    },
+    "demo_pr_structure": {
+      "has_template": true,
+      "required_sections": [
+        "What does this PR do?",
+        "Who can review?"
+      ],
+      "checklist_items": []
+    },
+    "policy_scanned_at": "2026-12-29T15:32:14.996164+00:00"
+  },
+  {
+    "repo": "istio/istio",
+    "tier": "tier_1_flagship",
+    "bucket": "beginner_friendly_unknowns",
+    "primary_language": "Go",
+    "domain_tags": [
+      "networking",
+      "kubernetes"
+    ],
+    "gsoc_years": [],
+    "stargazerCount": 38653,
+    "isArchived": false,
+    "licenseInfo": {
+      "spdxId": "Apache-2.0"
+    },
+    "pushedAt": "2026-12-29T14:54:39Z",
+    "external_pr_count": 11,
+    "external_pr_merge_rate": 1.0,
+    "low_sample": false,
+    "median_first_response_hours": 0.003611111111111111,
+    "responded_pr_count": 11,
+    "truncated_pr_count": 0,
+    "hasSecurityPolicy": true,
+    "open_issues": 8,
+    "scorecard_status": "INDEXED",
+    "security_score": 6.3,
+    "scorecard_checks": {
+      "Dangerous-Workflow": null,
+      "Binary-Artifacts": 10,
+      "Token-Permissions": null,
+      "Maintained": 10
+    },
+    "device_safe": true,
+    "status": "ACTIVE",
+    "block_reasons": [],
+    "contributor_score": 89.6,
+    "response_speed": "FAST_<24H",
+    "updated_at": "2026-12-29T15:30:50.536966+00:00",
+    "ai_policy": "UNSPECIFIED",
+    "ai_policy_source": null,
+    "ai_policy_evidence": null,
+    "contributor_rules": {
+      "requires_cla": false,
+      "requires_dco": false,
+      "max_open_prs": null,
+      "requires_linked_issue": false
+    },
+    "demo_pr_structure": {
+      "has_template": true,
+      "required_sections": [
+        "Please provide a description of this PR",
+        "To help us figure out who should review this PR, please put an X in all the areas that this PR affec",
+        "Please check any characteristics that apply to this pull request."
+      ],
+      "checklist_items": [
+        "Ambient",
+        "Configuration Infrastructure",
+        "Docs",
+        "Dual Stack",
+        "Installation",
+        "Networking",
+        "Performance and Scalability",
+        "Extensions and Telemetry"
+      ]
+    },
+    "policy_scanned_at": "2026-12-29T15:32:15.535984+00:00"
+  },
+  {
+    "repo": "microsoft/vscode",
+    "tier": "tier_1_flagship",
+    "bucket": "beginner_friendly_unknowns",
+    "primary_language": "TypeScript",
+    "domain_tags": [
+      "editor",
+      "tooling"
+    ],
+    "gsoc_years": [],
+    "stargazerCount": 194856,
+    "isArchived": false,
+    "licenseInfo": {
+      "spdxId": "MIT"
+    },
+    "pushedAt": "2026-12-29T14:30:19Z",
+    "external_pr_count": 20,
+    "external_pr_merge_rate": 0.1,
+    "low_sample": false,
+    "median_first_response_hours": 2880.9068055555554,
+    "responded_pr_count": 16,
+    "truncated_pr_count": 0,
+    "hasSecurityPolicy": true,
+    "open_issues": 402,
+    "scorecard_status": "INDEXED",
+    "security_score": 7.4,
+    "scorecard_checks": {
+      "Dangerous-Workflow": 10,
+      "Binary-Artifacts": 7,
+      "Token-Permissions": 0,
+      "Maintained": 10
+    },
+    "device_safe": true,
+    "status": "ACTIVE",
+    "block_reasons": [],
+    "contributor_score": 34.01,
+    "response_speed": "SLOW",
+    "updated_at": "2026-12-29T15:30:52.722888+00:00",
+    "ai_policy": "ALLOWED",
+    "ai_policy_source": "AGENTS.md",
+    "ai_policy_evidence": "# VS Code Agents Instructions",
+    "contributor_rules": {
+      "requires_cla": false,
+      "requires_dco": false,
+      "max_open_prs": null,
+      "requires_linked_issue": false
+    },
+    "demo_pr_structure": {
+      "has_template": true,
+      "required_sections": [],
+      "checklist_items": []
+    },
+    "policy_scanned_at": "2026-12-29T15:32:15.928603+00:00"
+  },
+  {
+    "repo": "moby/moby",
+    "tier": "tier_1_flagship",
+    "bucket": "beginner_friendly_unknowns",
+    "primary_language": "Go",
+    "domain_tags": [
+      "containers",
+      "runtime"
+    ],
+    "gsoc_years": [],
+    "stargazerCount": 72552,
+    "isArchived": false,
+    "licenseInfo": {
+      "spdxId": "Apache-2.0"
+    },
+    "pushedAt": "2026-12-28T09:45:09Z",
+    "external_pr_count": 30,
+    "external_pr_merge_rate": 0.4666666666666667,
+    "low_sample": false,
+    "median_first_response_hours": 15.194861111111111,
+    "responded_pr_count": 22,
+    "truncated_pr_count": 0,
+    "hasSecurityPolicy": true,
+    "open_issues": 31,
+    "scorecard_status": "INDEXED",
+    "security_score": 9.1,
+    "scorecard_checks": {
+      "Dangerous-Workflow": 10,
+      "Binary-Artifacts": 10,
+      "Token-Permissions": 10,
+      "Maintained": 10
+    },
+    "device_safe": true,
+    "status": "ACTIVE",
+    "block_reasons": [],
+    "contributor_score": 67.17,
+    "response_speed": "FAST_<24H",
+    "updated_at": "2026-12-29T15:30:54.466542+00:00",
+    "ai_policy": "DISCLOSURE_REQUIRED",
+    "ai_policy_source": "CONTRIBUTING.md",
+    "ai_policy_evidence": "For AI-assisted pull requests, add a `Created with: <AGENT NAME>` note at the end of the description.",
+    "contributor_rules": {
+      "requires_cla": false,
+      "requires_dco": true,
+      "max_open_prs": null,
+      "requires_linked_issue": false
+    },
+    "demo_pr_structure": {
+      "has_template": true,
+      "required_sections": [
+        "Summary",
+        "Release notes (optional)",
+        "A picture of a cute animal (not mandatory but encouraged)"
+      ],
+      "checklist_items": []
+    },
+    "policy_scanned_at": "2026-12-29T15:32:16.403769+00:00"
   }
 ]

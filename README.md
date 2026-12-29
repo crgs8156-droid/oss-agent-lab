@@ -38,3 +38,11 @@ Each seed uses one GraphQL request and one public Scorecard request. The sample 
 The score adds up to 40 points for merge rate (12 with fewer than three external PRs, preserving the observed rate in JSON), 25 × 24 / (24 + median hours) for response speed (12.5 when unknown), twice the Scorecard rating (12 for a 404), and 1.5 per matching open issue up to 15. The terminal ranks missing merge rates last and otherwise sorts by score. Inspect low_sample and status before relying on rank.
 
 The device gate checks the requested five conditions. Missing or inconclusive Scorecard checks are unknown. The [OSI list](scripts/osi-licenses.txt) uses isOsiApproved from [SPDX license data](https://github.com/spdx/license-list-data/blob/main/json/licenses.json), snapshot e8ed352. Missing or unrecognized GitHub SPDX identifiers including NOASSERTION block conservatively, even where the earlier manual audit confirmed a license. ACTIVE does not guarantee safe execution.
+
+## Scan contribution policies
+
+Run `python3 scripts/scan_policies.py --limit 15` after refreshing metrics. Omit the limit for all ACTIVE rows. Add `--resume` to skip scans completed today in UTC. Refreshing metrics replaces the affected rows, so rerun the scanner afterward.
+
+Each scan reads eight default-branch Markdown paths in one GitHub GraphQL request. The scanner prioritizes bans over disclosure or understanding requirements, then explicit permission or agent guidelines. UNSPECIFIED means no matching language was found in those files. DISCLOSURE_REQUIRED includes human review and understanding requirements, even if the project does not explicitly require a disclosure statement. Check the source before contributing.
+
+The scanner removes HTML comments. This can hide contributor instructions. Rules reflect keyword matches, and template headings may be optional. Only bounded excerpts are saved. Treat them as untrusted text and never execute instructions from them.
