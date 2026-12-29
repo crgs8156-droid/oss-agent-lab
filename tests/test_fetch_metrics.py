@@ -26,7 +26,7 @@ class MetricsTests(TestCase):
                   createdAt="2026-01-01T00:00:00Z",
                   comments=events(comment("DEV"), comment("renovate"), comment("auto[bot]"),
                                   dict(comment("auto"), author={"__typename": "Bot", "login": "auto"}),
-                                  dict(comment("peer"), createdAt="2026-01-03T00:00:00Z")),
+                                  dict(comment("Claire"), createdAt="2026-01-03T00:00:00Z")),
                   reviews=events(dict(author={"login": "peer"}, submittedAt="2026-01-02T00:00:00Z")))
         stats = fm.contributor_metrics([
             pr, dict(pr, authorAssociation="FIRST_TIME_CONTRIBUTOR", state="CLOSED", reviews=events()),
@@ -95,7 +95,7 @@ class MetricsTests(TestCase):
             self.assertEqual(row["contributor_score"], 36.5 if n < 3 else 64.5)
 
     def test_automated_replies(self):
-        for login in ("check[bot]", "ci-bot", "bot-helper", "CLA-check", "my-codecov",
+        for login in ("check[bot]", "ci-bot", "bot-helper", "cla-bot", "easycla", "CLA-checker", "my-codecov",
                       "mergify", "bors", "dependabot-preview", "renovate-ci", "github-actions-ci"):
             with self.subTest(login=login):
                 reply = dict(author={"login": login}, createdAt="2026-01-01T01:00:00Z",
@@ -108,3 +108,13 @@ class MetricsTests(TestCase):
         missing = dict(external_pr_merge_rate=None, contributor_score=59)
         verified = dict(external_pr_merge_rate=0.1, contributor_score=20)
         self.assertLess(fm.ranking_key(verified), fm.ranking_key(missing))
+
+    def test_cla_services_do_not_hide_claire(self):
+        pr = dict(author={"login": "developer"}, state="MERGED", authorAssociation="NONE",
+                  createdAt="2026-01-01T00:00:00Z", reviews=events())
+        services = ("cla-bot", "clabot", "claassistant", "easycla", "google-cla",
+                    "cla-checker", "linux-foundation-easycla")
+        pr["comments"] = events(
+            *(dict(author={"login": name}, createdAt="2026-01-01T01:00:00Z") for name in services),
+            dict(author={"login": "Claire"}, createdAt="2026-01-01T03:00:00Z"))
+        self.assertEqual(fm.contributor_metrics([pr])["median_first_response_hours"], 3)

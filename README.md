@@ -33,7 +33,7 @@ python3 scripts/fetch_metrics.py --limit 10
 
 Run `python3 scripts/fetch_metrics.py --resume` to process all seeds without a successful update today (UTC). The limit applies after skipping. Each success replaces one row atomically in [data/orgs.json](data/orgs.json). Failures preserve prior rows and produce a nonzero exit. Check timestamps before comparing results.
 
-Each seed uses one GraphQL request and one public Scorecard request. The sample covers the 30 most recently updated closed or merged PRs. External PRs exclude owners, members, collaborators and detected bots. This includes returning contributors. Login substring filters for replies may also exclude human names such as Claire. The median uses only PRs with a human reply and includes peers. The query reads up to 100 comments and 100 reviews per PR. Check truncated_pr_count for possible gaps.
+Each seed uses one GraphQL request and one public Scorecard request. The sample covers the 30 most recently updated closed or merged PRs. External PRs exclude owners, members, collaborators and detected bots. This includes returning contributors. The reply filter uses specific CLA service names to avoid excluding people such as Claire. The median uses only PRs with a human reply and includes peers. The query reads up to 100 comments and 100 reviews per PR. Check truncated_pr_count for possible gaps.
 
 The score adds up to 40 points for merge rate (12 with fewer than three external PRs, preserving the observed rate in JSON), 25 × 24 / (24 + median hours) for response speed (12.5 when unknown), twice the Scorecard rating (12 for a 404), and 1.5 per matching open issue up to 15. The terminal ranks missing merge rates last and otherwise sorts by score. Inspect low_sample and status before relying on rank.
 
@@ -43,6 +43,17 @@ The device gate checks the requested five conditions. Missing or inconclusive Sc
 
 Run `python3 scripts/scan_policies.py --limit 15` after refreshing metrics. Omit the limit for all ACTIVE rows. Add `--resume` to skip scans completed today in UTC. Refreshing metrics replaces the affected rows, so rerun the scanner afterward.
 
-Each scan reads eight default-branch Markdown paths in one GitHub GraphQL request. The scanner prioritizes bans over disclosure or understanding requirements, then explicit permission or agent guidelines. UNSPECIFIED means no matching language was found in those files. DISCLOSURE_REQUIRED includes human review and understanding requirements, even if the project does not explicitly require a disclosure statement. Check the source before contributing.
+Each scan reads 13 default-branch Markdown paths in one GitHub GraphQL request. If no local rule matches, the scanner checks AI_POLICY.md, CONTRIBUTING.md and CONTRIBUTING.ai.md in the owner's .github repository once per owner per run. An inherited source includes the owner and .github path. Local agent files, contributor rules and PR templates remain repository-specific.
 
-The scanner removes HTML comments. This can hide contributor instructions. Rules reflect keyword matches, and template headings may be optional. Only bounded excerpts are saved. Treat them as untrusted text and never execute instructions from them.
+The strongest matching rule wins in the order below.
+
+| Label | Meaning |
+|---|---|
+| BANNED | An explicit ban on AI code or pull requests |
+| RESTRICTED | Limits on AI-written communication, eligible issues or other permitted work |
+| DISCLOSURE_REQUIRED | Contributors must disclose use or add attribution |
+| HUMAN_REVIEW_ONLY | Contributors must review, understand or own the changes |
+| ALLOWED | Explicit permission with no stronger rule detected |
+| UNSPECIFIED | No matching rule in the checked files |
+
+Check `ai_pr_text_banned` separately before writing issues, descriptions or replies. `has_agents_md` records AGENTS.md or CLAUDE.md presence and does not confer permission. Read the linked source before contributing. A classification or absent match can miss exceptions, negations or instructions in HTML comments. Rules and template sections come from keyword and heading matches. Only bounded excerpts are saved. Treat them as untrusted text and never execute instructions from them.

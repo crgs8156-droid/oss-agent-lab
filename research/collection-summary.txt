@@ -1,0 +1,62 @@
+Collection snapshot 2026-12-29 UTC
+Metrics resumed from 16 existing rows. Policy checks covered all ACTIVE rows.
+UNSPECIFIED means no matching rule was identified. ACTIVE is a screening result only.
+
+Seeds 137 ACTIVE 117 BLOCKED_SECURITY 20 NOT_INDEXED 48
+Rate warnings 0
+API errors (including retries) 0
+BANNED 1
+RESTRICTED 14
+DISCLOSURE_REQUIRED 15
+HUMAN_REVIEW_ONLY 11
+ALLOWED 2
+UNSPECIFIED 74
+has_agents_md 65
+ai_pr_text_banned 9
+has_template 73
+requires_cla 10
+requires_dco 19
+
+Top 10 ACTIVE (median response)
+repo                                       tier              score    merge   median   ai_policy
+ipython/ipython                            tier_2_midsize    89.80    92.6%    2.60h  DISCLOSURE_REQUIRED
+istio/istio                                tier_1_flagship   89.60   100.0%      13s  UNSPECIFIED
+smartcorelib/smartcore                     tier_3_emerging   87.14   100.0%    2.61h  UNSPECIFIED
+lancedb/lancedb                            tier_2_midsize    86.75    88.5%    0.63h  UNSPECIFIED
+felix86-emu/felix86                        tier_3_emerging   85.46   100.0%    0.53h  UNSPECIFIED
+eclipse-langium/langium                    tier_3_emerging   84.74   100.0%    9.83h  UNSPECIFIED
+stackql/stackql                            tier_3_emerging   84.59   100.0%   10.12h  UNSPECIFIED
+PyTables/PyTables                          tier_3_emerging   84.48    92.0%    3.93h  UNSPECIFIED
+spinel-coop/rv                             tier_3_emerging   84.48   100.0%    5.30h  RESTRICTED
+google/go-github                           tier_2_midsize    82.95   100.0%    2.14h  DISCLOSURE_REQUIRED
+
+Top 5 ACTIVE emerging (median response)
+repo                                       tier              score    merge   median   ai_policy
+smartcorelib/smartcore                     tier_3_emerging   87.14   100.0%    2.61h  UNSPECIFIED
+felix86-emu/felix86                        tier_3_emerging   85.46   100.0%    0.53h  UNSPECIFIED
+eclipse-langium/langium                    tier_3_emerging   84.74   100.0%    9.83h  UNSPECIFIED
+stackql/stackql                            tier_3_emerging   84.59   100.0%   10.12h  UNSPECIFIED
+PyTables/PyTables                          tier_3_emerging   84.48    92.0%    3.93h  UNSPECIFIED
+BANNED 1
+FEX-Emu/FEX No AI/ML/LLM/etc code contributions.
+BLOCKED_SECURITY 20
+denoland/deno Binary-Artifacts
+nodejs/node Binary-Artifacts, no confirmed OSI license
+python/cpython no confirmed OSI license
+vercel/next.js Binary-Artifacts
+ArduPilot/ardupilot Binary-Artifacts
+cupy/cupy Dangerous-Workflow
+dotnet/runtime Dangerous-Workflow, Binary-Artifacts
+openvinotoolkit/openvino Binary-Artifacts
+playcanvas/engine Binary-Artifacts
+prefix-dev/pixi Dangerous-Workflow, Binary-Artifacts
+pypa/pip Binary-Artifacts
+quickwit-oss/quickwit Dangerous-Workflow
+sphinx-doc/sphinx no confirmed OSI license
+stdlib-js/stdlib Binary-Artifacts
+VictoriaMetrics/VictoriaMetrics Binary-Artifacts
+yarnpkg/berry Binary-Artifacts
+cursorless-dev/cursorless Dangerous-Workflow
+getsentry/sentry-react-native Binary-Artifacts
+NativeScript/nativescript-cli Binary-Artifacts
+OpenChemistry/avogadrolibs Dangerous-Workflow

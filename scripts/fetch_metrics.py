@@ -98,7 +98,8 @@ def timestamp(value):
     return datetime.fromisoformat(value.replace("Z", "+00:00"))
 
 
-BOT_PATTERNS = ("[bot]", "-bot", "bot-", "cla", "codecov", "mergify", "bors",
+BOT_PATTERNS = ("[bot]", "-bot", "bot-", "cla-bot", "clabot", "claassistant",
+                "easycla", "google-cla", "cla-checker", "linux-foundation-easycla", "codecov", "mergify", "bors",
                 "dependabot", "renovate", "github-actions")
 
 
