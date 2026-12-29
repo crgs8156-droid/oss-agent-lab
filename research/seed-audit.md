@@ -14,7 +14,7 @@ The original [screening snapshot](screening.csv) has 77 distinct entries. GitHub
 
 Filter the evidence CSV for a published policy, a recent issue update, few comments and a small open PR count. Blank queue fields mean unmeasured. Read the thread and look for linked work first. For example, [pyscn #810](https://github.com/ludo-technologies/pyscn/issues/810) describes a remaining case after an earlier fix. Check whether a small regression test is still wanted. [StackQL #252](https://github.com/stackql/stackql/issues/252) already had a volunteer despite being unassigned.
 
-Start with the [browser-only precautions](../README.md). A policy page was confirmed for 107 projects, including 31 emerging projects. Treat unverified rows as research leads and verify reporting channels before deeper work. No candidate code ran locally. Public evidence cannot guarantee device safety, test quality, low competition or acceptance.
+Start with the [browser-only precautions](../OPERATIONS.md). A policy page was confirmed for 107 projects, including 31 emerging projects. Treat unverified rows as research leads and verify reporting channels before deeper work. No candidate code ran locally. Public evidence cannot guarantee device safety, test quality, low competition or acceptance.
 
 ## Selection rules and limits
 

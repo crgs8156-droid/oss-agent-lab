@@ -1,6 +1,6 @@
 # Open-source contribution shortlist
 
-On 2026-12-29 UTC, 42 of 77 GitHub repository candidates met the criteria below. Each represents a different organization account. **The recommendation covers browser-only text contributions.** No project, release, maintainer account or development environment has been certified safe. See the [device precautions](../README.md) before starting.
+On 2026-12-29 UTC, 42 of 77 GitHub repository candidates met the criteria below. Each represents a different organization account. **The recommendation covers browser-only text contributions.** No project, release, maintainer account or development environment has been certified safe. See the [device precautions](../OPERATIONS.md) before starting.
 
 ## Where to start
 
